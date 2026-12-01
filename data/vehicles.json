@@ -1,5 +1,5 @@
 {
-  "_help": "To add a vehicle, copy one block below. 'photos' can hold as many images as you like (front, rear, driver, passenger, three-quarters, roof, details). Put an eBay listing URL in 'ebay' to show a 'View on eBay' button. See SITE-GUIDE.md.",
+  "_help": "To add a vehicle, copy one block. 'photos' can hold as many images as you like; the first is the cover. 'thumb' is optional (a small copy for fast loading). Put an eBay listing URL in 'ebay' to show a 'View on eBay' button. See SITE-GUIDE.md.",
   "categories": [
     {
       "id": "police",
@@ -19,310 +19,534 @@
   ],
   "vehicles": [
     {
+      "id": "crown-vic-unit-81",
+      "title": "Crown Victoria: Unit 81",
+      "category": "police",
+      "photos": [
+        {
+          "src": "vehicles/crown-vic-unit-81/01-passenger-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/01-passenger-side.jpg",
+          "label": "Passenger side",
+          "alt": "Crown Victoria: Unit 81, passenger side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/02-front.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/02-front.jpg",
+          "label": "Front",
+          "alt": "Crown Victoria: Unit 81, front"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/03-front-three-quarter-passenger-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/03-front-three-quarter-passenger-side.jpg",
+          "label": "Front three-quarter, passenger side",
+          "alt": "Crown Victoria: Unit 81, front three-quarter, passenger side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/04-front-three-quarter-driver-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/04-front-three-quarter-driver-side.jpg",
+          "label": "Front three-quarter, driver side",
+          "alt": "Crown Victoria: Unit 81, front three-quarter, driver side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/05-passenger-side-overhead.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/05-passenger-side-overhead.jpg",
+          "label": "Passenger side, overhead",
+          "alt": "Crown Victoria: Unit 81, passenger side, overhead"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/06-passenger-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/06-passenger-side.jpg",
+          "label": "Passenger side",
+          "alt": "Crown Victoria: Unit 81, passenger side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/07-driver-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/07-driver-side.jpg",
+          "label": "Driver side",
+          "alt": "Crown Victoria: Unit 81, driver side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/08-driver-side-outdoors.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/08-driver-side-outdoors.jpg",
+          "label": "Driver side, outdoors",
+          "alt": "Crown Victoria: Unit 81, driver side, outdoors"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/09-rear-three-quarter-driver-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/09-rear-three-quarter-driver-side.jpg",
+          "label": "Rear three-quarter, driver side",
+          "alt": "Crown Victoria: Unit 81, rear three-quarter, driver side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/10-rear-three-quarter-driver-side-studio.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/10-rear-three-quarter-driver-side-studio.jpg",
+          "label": "Rear three-quarter, driver side (studio)",
+          "alt": "Crown Victoria: Unit 81, rear three-quarter, driver side (studio)"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/11-rear-three-quarter-driver-side-outdoors.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/11-rear-three-quarter-driver-side-outdoors.jpg",
+          "label": "Rear three-quarter, driver side (outdoors)",
+          "alt": "Crown Victoria: Unit 81, rear three-quarter, driver side (outdoors)"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/12-rear-three-quarter-passenger-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/12-rear-three-quarter-passenger-side.jpg",
+          "label": "Rear three-quarter, passenger side",
+          "alt": "Crown Victoria: Unit 81, rear three-quarter, passenger side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/13-rear-three-quarter-passenger-side-close.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/13-rear-three-quarter-passenger-side-close.jpg",
+          "label": "Rear three-quarter, passenger side (close)",
+          "alt": "Crown Victoria: Unit 81, rear three-quarter, passenger side (close)"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/14-rear.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/14-rear.jpg",
+          "label": "Rear",
+          "alt": "Crown Victoria: Unit 81, rear"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/15-rear-wide.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/15-rear-wide.jpg",
+          "label": "Rear (wide)",
+          "alt": "Crown Victoria: Unit 81, rear (wide)"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/16-rear-overhead.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/16-rear-overhead.jpg",
+          "label": "Rear, overhead",
+          "alt": "Crown Victoria: Unit 81, rear, overhead"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/17-front-overhead.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/17-front-overhead.jpg",
+          "label": "Front, overhead",
+          "alt": "Crown Victoria: Unit 81, front, overhead"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/18-front-doors-open.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/18-front-doors-open.jpg",
+          "label": "Front, doors open",
+          "alt": "Crown Victoria: Unit 81, front, doors open"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-81/19-front-doors-open-outdoors.jpg",
+          "thumb": "vehicles/crown-vic-unit-81/thumbs/19-front-doors-open-outdoors.jpg",
+          "label": "Front, doors open (outdoors)",
+          "alt": "Crown Victoria: Unit 81, front, doors open (outdoors)"
+        }
+      ],
+      "description": "1/24 scale Ford Crown Victoria police cruiser, Unit 81, with push bumper.",
+      "ebay": ""
+    },
+    {
+      "id": "crown-vic-unit-94",
+      "title": "Crown Victoria: Unit 94",
+      "category": "police",
+      "photos": [
+        {
+          "src": "vehicles/crown-vic-unit-94/01-front-three-quarter-driver-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-94/thumbs/01-front-three-quarter-driver-side.jpg",
+          "label": "Front three-quarter, driver side",
+          "alt": "Crown Victoria: Unit 94, front three-quarter, driver side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-94/02-front-three-quarter-passenger-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-94/thumbs/02-front-three-quarter-passenger-side.jpg",
+          "label": "Front three-quarter, passenger side",
+          "alt": "Crown Victoria: Unit 94, front three-quarter, passenger side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-94/03-rear-three-quarter-driver-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-94/thumbs/03-rear-three-quarter-driver-side.jpg",
+          "label": "Rear three-quarter, driver side",
+          "alt": "Crown Victoria: Unit 94, rear three-quarter, driver side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-94/04-rear-three-quarter-passenger-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-94/thumbs/04-rear-three-quarter-passenger-side.jpg",
+          "label": "Rear three-quarter, passenger side",
+          "alt": "Crown Victoria: Unit 94, rear three-quarter, passenger side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-94/05-rear.jpg",
+          "thumb": "vehicles/crown-vic-unit-94/thumbs/05-rear.jpg",
+          "label": "Rear",
+          "alt": "Crown Victoria: Unit 94, rear"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-94/06-rear-straight-on.jpg",
+          "thumb": "vehicles/crown-vic-unit-94/thumbs/06-rear-straight-on.jpg",
+          "label": "Rear, straight on",
+          "alt": "Crown Victoria: Unit 94, rear, straight on"
+        }
+      ],
+      "description": "1/24 scale Ford Crown Victoria police cruiser, Unit 94.",
+      "ebay": ""
+    },
+    {
+      "id": "crown-vic-unit-664",
+      "title": "Crown Victoria: Unit 664, Freeway Patrol",
+      "category": "police",
+      "photos": [
+        {
+          "src": "vehicles/crown-vic-unit-664/01-passenger-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-664/thumbs/01-passenger-side.jpg",
+          "label": "Passenger side",
+          "alt": "Crown Victoria: Unit 664, Freeway Patrol, passenger side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-664/02-front-three-quarter-passenger-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-664/thumbs/02-front-three-quarter-passenger-side.jpg",
+          "label": "Front three-quarter, passenger side",
+          "alt": "Crown Victoria: Unit 664, Freeway Patrol, front three-quarter, passenger side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-664/03-front-three-quarter-driver-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-664/thumbs/03-front-three-quarter-driver-side.jpg",
+          "label": "Front three-quarter, driver side",
+          "alt": "Crown Victoria: Unit 664, Freeway Patrol, front three-quarter, driver side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-664/04-front-three-quarter-driver-side-overhead.jpg",
+          "thumb": "vehicles/crown-vic-unit-664/thumbs/04-front-three-quarter-driver-side-overhead.jpg",
+          "label": "Front three-quarter, driver side (overhead)",
+          "alt": "Crown Victoria: Unit 664, Freeway Patrol, front three-quarter, driver side (overhead)"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-664/05-rear-three-quarter-passenger-side-overhead.jpg",
+          "thumb": "vehicles/crown-vic-unit-664/thumbs/05-rear-three-quarter-passenger-side-overhead.jpg",
+          "label": "Rear three-quarter, passenger side (overhead)",
+          "alt": "Crown Victoria: Unit 664, Freeway Patrol, rear three-quarter, passenger side (overhead)"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-664/06-rear-three-quarter-passenger-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-664/thumbs/06-rear-three-quarter-passenger-side.jpg",
+          "label": "Rear three-quarter, passenger side",
+          "alt": "Crown Victoria: Unit 664, Freeway Patrol, rear three-quarter, passenger side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-664/07-rear-three-quarter-driver-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-664/thumbs/07-rear-three-quarter-driver-side.jpg",
+          "label": "Rear three-quarter, driver side",
+          "alt": "Crown Victoria: Unit 664, Freeway Patrol, rear three-quarter, driver side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-664/08-rear.jpg",
+          "thumb": "vehicles/crown-vic-unit-664/thumbs/08-rear.jpg",
+          "label": "Rear",
+          "alt": "Crown Victoria: Unit 664, Freeway Patrol, rear"
+        }
+      ],
+      "description": "1/24 scale Ford Crown Victoria, Unit 664, with Freeway Patrol markings.",
+      "ebay": ""
+    },
+    {
+      "id": "crown-vic-unit-22",
+      "title": "Crown Victoria: Unit 22",
+      "category": "police",
+      "photos": [
+        {
+          "src": "vehicles/crown-vic-unit-22/01-front-three-quarter-passenger-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-22/thumbs/01-front-three-quarter-passenger-side.jpg",
+          "label": "Front three-quarter, passenger side",
+          "alt": "Crown Victoria: Unit 22, front three-quarter, passenger side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-22/02-rear-three-quarter-driver-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-22/thumbs/02-rear-three-quarter-driver-side.jpg",
+          "label": "Rear three-quarter, driver side",
+          "alt": "Crown Victoria: Unit 22, rear three-quarter, driver side"
+        }
+      ],
+      "description": "1/24 scale Ford Crown Victoria police cruiser, Unit 22.",
+      "ebay": ""
+    },
+    {
+      "id": "crown-vic-unit-605",
+      "title": "Crown Victoria: Unit 605, Freeway Patrol",
+      "category": "police",
+      "photos": [
+        {
+          "src": "vehicles/crown-vic-unit-605/01-front-three-quarter-passenger-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-605/thumbs/01-front-three-quarter-passenger-side.jpg",
+          "label": "Front three-quarter, passenger side",
+          "alt": "Crown Victoria: Unit 605, Freeway Patrol, front three-quarter, passenger side"
+        },
+        {
+          "src": "vehicles/crown-vic-unit-605/02-rear-three-quarter-driver-side.jpg",
+          "thumb": "vehicles/crown-vic-unit-605/thumbs/02-rear-three-quarter-driver-side.jpg",
+          "label": "Rear three-quarter, driver side",
+          "alt": "Crown Victoria: Unit 605, Freeway Patrol, rear three-quarter, driver side"
+        }
+      ],
+      "description": "1/24 scale Ford Crown Victoria, Unit 605, with Freeway Patrol markings.",
+      "ebay": ""
+    },
+    {
+      "id": "caprice-unit-63",
+      "title": "Chevrolet Caprice: Unit 63",
+      "category": "police",
+      "photos": [
+        {
+          "src": "vehicles/caprice-unit-63/01-front-three-quarter-passenger-side.jpg",
+          "thumb": "vehicles/caprice-unit-63/thumbs/01-front-three-quarter-passenger-side.jpg",
+          "label": "Front three-quarter, passenger side",
+          "alt": "Chevrolet Caprice: Unit 63, front three-quarter, passenger side"
+        },
+        {
+          "src": "vehicles/caprice-unit-63/02-rear-three-quarter-driver-side.jpg",
+          "thumb": "vehicles/caprice-unit-63/thumbs/02-rear-three-quarter-driver-side.jpg",
+          "label": "Rear three-quarter, driver side",
+          "alt": "Chevrolet Caprice: Unit 63, rear three-quarter, driver side"
+        }
+      ],
+      "description": "1/24 scale Chevrolet Caprice police cruiser, Unit 63.",
+      "ebay": ""
+    },
+    {
+      "id": "caprice-unit-l09",
+      "title": "Chevrolet Caprice: Unit L09",
+      "category": "police",
+      "photos": [
+        {
+          "src": "vehicles/caprice-unit-l09/01-front-three-quarter-driver-side.jpg",
+          "thumb": "vehicles/caprice-unit-l09/thumbs/01-front-three-quarter-driver-side.jpg",
+          "label": "Front three-quarter, driver side",
+          "alt": "Chevrolet Caprice: Unit L09, front three-quarter, driver side"
+        },
+        {
+          "src": "vehicles/caprice-unit-l09/02-front-three-quarter-driver-side-outdoors.jpg",
+          "thumb": "vehicles/caprice-unit-l09/thumbs/02-front-three-quarter-driver-side-outdoors.jpg",
+          "label": "Front three-quarter, driver side (outdoors)",
+          "alt": "Chevrolet Caprice: Unit L09, front three-quarter, driver side (outdoors)"
+        },
+        {
+          "src": "vehicles/caprice-unit-l09/03-front-overhead.jpg",
+          "thumb": "vehicles/caprice-unit-l09/thumbs/03-front-overhead.jpg",
+          "label": "Front, overhead",
+          "alt": "Chevrolet Caprice: Unit L09, front, overhead"
+        },
+        {
+          "src": "vehicles/caprice-unit-l09/04-driver-side-outdoors.jpg",
+          "thumb": "vehicles/caprice-unit-l09/thumbs/04-driver-side-outdoors.jpg",
+          "label": "Driver side, outdoors",
+          "alt": "Chevrolet Caprice: Unit L09, driver side, outdoors"
+        },
+        {
+          "src": "vehicles/caprice-unit-l09/05-driver-side.jpg",
+          "thumb": "vehicles/caprice-unit-l09/thumbs/05-driver-side.jpg",
+          "label": "Driver side",
+          "alt": "Chevrolet Caprice: Unit L09, driver side"
+        }
+      ],
+      "description": "1/24 scale Chevrolet Caprice police cruiser, Unit L09.",
+      "ebay": ""
+    },
+    {
+      "id": "toledo-police-crown-vic",
+      "title": "Toledo Police: Crown Victoria",
+      "category": "police",
+      "photos": [
+        {
+          "src": "vehicles/toledo-police-crown-vic/01-front-three-quarter-driver-side.jpg",
+          "thumb": "vehicles/toledo-police-crown-vic/thumbs/01-front-three-quarter-driver-side.jpg",
+          "label": "Front three-quarter, driver side",
+          "alt": "Toledo Police: Crown Victoria, front three-quarter, driver side"
+        },
+        {
+          "src": "vehicles/toledo-police-crown-vic/02-front-three-quarter-passenger-side.jpg",
+          "thumb": "vehicles/toledo-police-crown-vic/thumbs/02-front-three-quarter-passenger-side.jpg",
+          "label": "Front three-quarter, passenger side",
+          "alt": "Toledo Police: Crown Victoria, front three-quarter, passenger side"
+        },
+        {
+          "src": "vehicles/toledo-police-crown-vic/03-driver-side.jpg",
+          "thumb": "vehicles/toledo-police-crown-vic/thumbs/03-driver-side.jpg",
+          "label": "Driver side",
+          "alt": "Toledo Police: Crown Victoria, driver side"
+        },
+        {
+          "src": "vehicles/toledo-police-crown-vic/04-passenger-side.jpg",
+          "thumb": "vehicles/toledo-police-crown-vic/thumbs/04-passenger-side.jpg",
+          "label": "Passenger side",
+          "alt": "Toledo Police: Crown Victoria, passenger side"
+        },
+        {
+          "src": "vehicles/toledo-police-crown-vic/05-front-doors-open.jpg",
+          "thumb": "vehicles/toledo-police-crown-vic/thumbs/05-front-doors-open.jpg",
+          "label": "Front, doors open",
+          "alt": "Toledo Police: Crown Victoria, front, doors open"
+        },
+        {
+          "src": "vehicles/toledo-police-crown-vic/06-rear.jpg",
+          "thumb": "vehicles/toledo-police-crown-vic/thumbs/06-rear.jpg",
+          "label": "Rear",
+          "alt": "Toledo Police: Crown Victoria, rear"
+        },
+        {
+          "src": "vehicles/toledo-police-crown-vic/07-rear-wide.jpg",
+          "thumb": "vehicles/toledo-police-crown-vic/thumbs/07-rear-wide.jpg",
+          "label": "Rear (wide)",
+          "alt": "Toledo Police: Crown Victoria, rear (wide)"
+        }
+      ],
+      "description": "1/24 scale Ford Crown Victoria in Toledo Police markings.",
+      "ebay": ""
+    },
+    {
+      "id": "plain-white-base-vehicle",
+      "title": "Plain White Base Vehicle",
+      "category": "police",
+      "photos": [
+        {
+          "src": "vehicles/plain-white-base-vehicle/01-passenger-side.jpg",
+          "thumb": "vehicles/plain-white-base-vehicle/thumbs/01-passenger-side.jpg",
+          "label": "Passenger side",
+          "alt": "Plain White Base Vehicle, passenger side"
+        },
+        {
+          "src": "vehicles/plain-white-base-vehicle/02-front-doors-open.jpg",
+          "thumb": "vehicles/plain-white-base-vehicle/thumbs/02-front-doors-open.jpg",
+          "label": "Front, doors open",
+          "alt": "Plain White Base Vehicle, front, doors open"
+        },
+        {
+          "src": "vehicles/plain-white-base-vehicle/03-rear-overhead.jpg",
+          "thumb": "vehicles/plain-white-base-vehicle/thumbs/03-rear-overhead.jpg",
+          "label": "Rear, overhead",
+          "alt": "Plain White Base Vehicle, rear, overhead"
+        }
+      ],
+      "description": "A plain white 1/24 diecast base vehicle with no graphics applied.",
+      "ebay": ""
+    },
+    {
+      "id": "fleet-units-81-664-l09",
+      "title": "Group Photos: Units 81, 664 & L09",
+      "category": "police",
+      "photos": [
+        {
+          "src": "vehicles/fleet-units-81-664-l09/01-three-cruisers-together.jpg",
+          "thumb": "vehicles/fleet-units-81-664-l09/thumbs/01-three-cruisers-together.jpg",
+          "label": "Three cruisers together",
+          "alt": "Group Photos: Units 81, 664 & L09, three cruisers together"
+        },
+        {
+          "src": "vehicles/fleet-units-81-664-l09/02-three-cruisers-together.jpg",
+          "thumb": "vehicles/fleet-units-81-664-l09/thumbs/02-three-cruisers-together.jpg",
+          "label": "Three cruisers together",
+          "alt": "Group Photos: Units 81, 664 & L09, three cruisers together"
+        },
+        {
+          "src": "vehicles/fleet-units-81-664-l09/03-three-cruisers-together.jpg",
+          "thumb": "vehicles/fleet-units-81-664-l09/thumbs/03-three-cruisers-together.jpg",
+          "label": "Three cruisers together",
+          "alt": "Group Photos: Units 81, 664 & L09, three cruisers together"
+        },
+        {
+          "src": "vehicles/fleet-units-81-664-l09/04-three-cruisers-together.jpg",
+          "thumb": "vehicles/fleet-units-81-664-l09/thumbs/04-three-cruisers-together.jpg",
+          "label": "Three cruisers together",
+          "alt": "Group Photos: Units 81, 664 & L09, three cruisers together"
+        },
+        {
+          "src": "vehicles/fleet-units-81-664-l09/05-three-cruisers-together.jpg",
+          "thumb": "vehicles/fleet-units-81-664-l09/thumbs/05-three-cruisers-together.jpg",
+          "label": "Three cruisers together",
+          "alt": "Group Photos: Units 81, 664 & L09, three cruisers together"
+        },
+        {
+          "src": "vehicles/fleet-units-81-664-l09/06-units-81-and-l09-outdoors.jpg",
+          "thumb": "vehicles/fleet-units-81-664-l09/thumbs/06-units-81-and-l09-outdoors.jpg",
+          "label": "Units 81 and L09, outdoors",
+          "alt": "Group Photos: Units 81, 664 & L09, units 81 and l09, outdoors"
+        },
+        {
+          "src": "vehicles/fleet-units-81-664-l09/07-units-81-and-l09-outdoors.jpg",
+          "thumb": "vehicles/fleet-units-81-664-l09/thumbs/07-units-81-and-l09-outdoors.jpg",
+          "label": "Units 81 and L09, outdoors",
+          "alt": "Group Photos: Units 81, 664 & L09, units 81 and l09, outdoors"
+        },
+        {
+          "src": "vehicles/fleet-units-81-664-l09/08-units-81-and-l09-outdoors.jpg",
+          "thumb": "vehicles/fleet-units-81-664-l09/thumbs/08-units-81-and-l09-outdoors.jpg",
+          "label": "Units 81 and L09, outdoors",
+          "alt": "Group Photos: Units 81, 664 & L09, units 81 and l09, outdoors"
+        },
+        {
+          "src": "vehicles/fleet-units-81-664-l09/09-units-81-and-l09-doors-open.jpg",
+          "thumb": "vehicles/fleet-units-81-664-l09/thumbs/09-units-81-and-l09-doors-open.jpg",
+          "label": "Units 81 and L09, doors open",
+          "alt": "Group Photos: Units 81, 664 & L09, units 81 and l09, doors open"
+        }
+      ],
+      "description": "Units 81, 664 and L09 photographed together.",
+      "ebay": ""
+    },
+    {
       "id": "miami-dade-charger",
-      "title": "Miami-Dade Police — Dodge Charger",
+      "title": "Miami-Dade Police: Dodge Charger",
       "category": "miami",
       "photos": [
         {
-          "src": "Miami_Dade_Pics/P1010001.JPG",
-          "alt": "Miami-Dade Police Dodge Charger"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "miami-dade-2",
-      "title": "Miami-Dade Series — No. 2",
-      "category": "miami",
-      "photos": [
-        {
-          "src": "Miami_Dade_Pics/P1010002.JPG",
-          "alt": "Miami-Dade Series 2"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "miami-dade-3",
-      "title": "Miami-Dade Series — No. 3",
-      "category": "miami",
-      "photos": [
-        {
-          "src": "Miami_Dade_Pics/P1010003.JPG",
-          "alt": "Miami-Dade Series 3"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "miami-dade-4",
-      "title": "Miami-Dade Series — No. 4",
-      "category": "miami",
-      "photos": [
-        {
-          "src": "Miami_Dade_Pics/P1010004.JPG",
-          "alt": "Miami-Dade Series 4"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "miami-dade-5",
-      "title": "Miami-Dade Series — No. 5",
-      "category": "miami",
-      "photos": [
-        {
-          "src": "Miami_Dade_Pics/P1010005.JPG",
-          "alt": "Miami-Dade Series 5"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "miami-dade-6",
-      "title": "Miami-Dade Series — No. 6",
-      "category": "miami",
-      "photos": [
-        {
-          "src": "Miami_Dade_Pics/P1010006.JPG",
-          "alt": "Miami-Dade Series 6"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "miami-dade-7",
-      "title": "Miami-Dade Series — No. 7",
-      "category": "miami",
-      "photos": [
-        {
-          "src": "Miami_Dade_Pics/P1010007.JPG",
-          "alt": "Miami-Dade Series 7"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "cpd-1",
-      "title": "CPD Series — No. 1",
-      "category": "police",
-      "photos": [
-        {
-          "src": "CPD 1.JPG",
-          "alt": "CPD Series 1"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "cpd-2",
-      "title": "CPD Series — No. 2",
-      "category": "police",
-      "photos": [
-        {
-          "src": "CPD 2.JPG",
-          "alt": "CPD Series 2"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "chevy-caprice-l09",
-      "title": "Chevy Caprice — L09",
-      "category": "police",
-      "photos": [
-        {
-          "src": "PC - Chevy Caprise L09.JPG",
-          "alt": "Chevy Caprice L09"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "interceptor-664",
-      "title": "Ford Interceptor — Unit 664",
-      "category": "police",
-      "photos": [
-        {
-          "src": "PC - Interceptor 664.JPG",
-          "alt": "Ford Interceptor Unit 664"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "interceptor-81",
-      "title": "Ford Interceptor — Unit 81",
-      "category": "police",
-      "photos": [
-        {
-          "src": "PC - Interceptor 81.JPG",
-          "alt": "Ford Interceptor Unit 81"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "police-cruiser-pc01",
-      "title": "Police Cruiser PC01",
-      "category": "police",
-      "photos": [
-        {
-          "src": "PC01 Driver.jpg",
-          "label": "Driver side",
-          "alt": "Police Cruiser PC01, driver side"
+          "src": "vehicles/miami-dade-charger/01-front-three-quarter-passenger-side.jpg",
+          "thumb": "vehicles/miami-dade-charger/thumbs/01-front-three-quarter-passenger-side.jpg",
+          "label": "Front three-quarter, passenger side",
+          "alt": "Miami-Dade Police: Dodge Charger, front three-quarter, passenger side"
         },
         {
-          "src": "PC01 Passenger.jpg",
-          "label": "Passenger side",
-          "alt": "Police Cruiser PC01, passenger side"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "police-cruiser-pc02",
-      "title": "Police Cruiser PC02",
-      "category": "police",
-      "photos": [
-        {
-          "src": "PC02 Driver.jpg",
-          "label": "Driver side",
-          "alt": "Police Cruiser PC02, driver side"
+          "src": "vehicles/miami-dade-charger/02-front-three-quarter-driver-side.jpg",
+          "thumb": "vehicles/miami-dade-charger/thumbs/02-front-three-quarter-driver-side.jpg",
+          "label": "Front three-quarter, driver side",
+          "alt": "Miami-Dade Police: Dodge Charger, front three-quarter, driver side"
         },
         {
-          "src": "PC02 Passenger.jpg",
-          "label": "Passenger side",
-          "alt": "Police Cruiser PC02, passenger side"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "police-cruiser-pc03",
-      "title": "Police Cruiser PC03",
-      "category": "police",
-      "photos": [
-        {
-          "src": "PC03 Driver.jpg",
-          "label": "Driver side",
-          "alt": "Police Cruiser PC03, driver side"
+          "src": "vehicles/miami-dade-charger/03-front.jpg",
+          "thumb": "vehicles/miami-dade-charger/thumbs/03-front.jpg",
+          "label": "Front",
+          "alt": "Miami-Dade Police: Dodge Charger, front"
         },
         {
-          "src": "PC03 Passenger.jpg",
-          "label": "Passenger side",
-          "alt": "Police Cruiser PC03, passenger side"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "police-cruiser-pc05",
-      "title": "Police Cruiser PC05",
-      "category": "police",
-      "photos": [
-        {
-          "src": "PC05 Driver.jpg",
-          "label": "Driver side",
-          "alt": "Police Cruiser PC05, driver side"
+          "src": "vehicles/miami-dade-charger/04-rear.jpg",
+          "thumb": "vehicles/miami-dade-charger/thumbs/04-rear.jpg",
+          "label": "Rear",
+          "alt": "Miami-Dade Police: Dodge Charger, rear"
         },
         {
-          "src": "PC05 Passenger.jpg",
-          "label": "Passenger side",
-          "alt": "Police Cruiser PC05, passenger side"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "custom-cruiser-1",
-      "title": "Custom Police Cruiser — No. 1",
-      "category": "police",
-      "photos": [
+          "src": "vehicles/miami-dade-charger/05-rear-centered.jpg",
+          "thumb": "vehicles/miami-dade-charger/thumbs/05-rear-centered.jpg",
+          "label": "Rear (centered)",
+          "alt": "Miami-Dade Police: Dodge Charger, rear (centered)"
+        },
         {
-          "src": "P1010001.JPG",
-          "alt": "Custom Police Cruiser 1"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "custom-cruiser-2",
-      "title": "Custom Police Cruiser — No. 2",
-      "category": "police",
-      "photos": [
+          "src": "vehicles/miami-dade-charger/06-rear-close.jpg",
+          "thumb": "vehicles/miami-dade-charger/thumbs/06-rear-close.jpg",
+          "label": "Rear (close)",
+          "alt": "Miami-Dade Police: Dodge Charger, rear (close)"
+        },
         {
-          "src": "P1010002.JPG",
-          "alt": "Custom Police Cruiser 2"
+          "src": "vehicles/miami-dade-charger/07-rear-alternate.jpg",
+          "thumb": "vehicles/miami-dade-charger/thumbs/07-rear-alternate.jpg",
+          "label": "Rear (alternate)",
+          "alt": "Miami-Dade Police: Dodge Charger, rear (alternate)"
         }
       ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "custom-emergency-3",
-      "title": "Custom Emergency Vehicle — No. 3",
-      "category": "police",
-      "photos": [
-        {
-          "src": "P1010003.JPG",
-          "alt": "Custom Emergency Vehicle 3"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "custom-emergency-5",
-      "title": "Custom Emergency Vehicle — No. 5",
-      "category": "police",
-      "photos": [
-        {
-          "src": "P1010005.JPG",
-          "alt": "Custom Emergency Vehicle 5"
-        }
-      ],
-      "description": "",
-      "ebay": ""
-    },
-    {
-      "id": "custom-emergency-8",
-      "title": "Custom Emergency Vehicle — No. 8",
-      "category": "police",
-      "photos": [
-        {
-          "src": "P1010008.JPG",
-          "alt": "Custom Emergency Vehicle 8"
-        }
-      ],
-      "description": "",
+      "description": "1/24 scale Dodge Charger in Miami-Dade Police markings.",
       "ebay": ""
     },
     {
       "id": "diamond-1",
-      "title": "Diamond Series — No. 1",
+      "title": "Diamond Series: No. 1",
       "category": "diamond",
       "photos": [
         {
-          "src": "Diamond_Series/DS - 1.jpg",
-          "alt": "Diamond Series 1"
+          "src": "vehicles/diamond-series/ds-01.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-01.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 1"
         }
       ],
       "description": "",
@@ -330,12 +554,14 @@
     },
     {
       "id": "diamond-2",
-      "title": "Diamond Series — No. 2",
+      "title": "Diamond Series: No. 2",
       "category": "diamond",
       "photos": [
         {
-          "src": "Diamond_Series/DS - 2.jpg",
-          "alt": "Diamond Series 2"
+          "src": "vehicles/diamond-series/ds-02.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-02.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 2"
         }
       ],
       "description": "",
@@ -343,12 +569,14 @@
     },
     {
       "id": "diamond-3",
-      "title": "Diamond Series — No. 3",
+      "title": "Diamond Series: No. 3",
       "category": "diamond",
       "photos": [
         {
-          "src": "Diamond_Series/DS - 3.jpg",
-          "alt": "Diamond Series 3"
+          "src": "vehicles/diamond-series/ds-03.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-03.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 3"
         }
       ],
       "description": "",
@@ -356,12 +584,14 @@
     },
     {
       "id": "diamond-4",
-      "title": "Diamond Series — No. 4",
+      "title": "Diamond Series: No. 4",
       "category": "diamond",
       "photos": [
         {
-          "src": "Diamond_Series/DS - 4.jpg",
-          "alt": "Diamond Series 4"
+          "src": "vehicles/diamond-series/ds-04.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-04.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 4"
         }
       ],
       "description": "",
@@ -369,12 +599,14 @@
     },
     {
       "id": "diamond-5",
-      "title": "Diamond Series — No. 5",
+      "title": "Diamond Series: No. 5",
       "category": "diamond",
       "photos": [
         {
-          "src": "Diamond_Series/DS - 5.jpg",
-          "alt": "Diamond Series 5"
+          "src": "vehicles/diamond-series/ds-05.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-05.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 5"
         }
       ],
       "description": "",
@@ -382,12 +614,14 @@
     },
     {
       "id": "diamond-6",
-      "title": "Diamond Series — No. 6",
+      "title": "Diamond Series: No. 6",
       "category": "diamond",
       "photos": [
         {
-          "src": "Diamond_Series/DS - 6.jpg",
-          "alt": "Diamond Series 6"
+          "src": "vehicles/diamond-series/ds-06.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-06.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 6"
         }
       ],
       "description": "",
@@ -395,12 +629,14 @@
     },
     {
       "id": "diamond-8",
-      "title": "Diamond Series — No. 8",
+      "title": "Diamond Series: No. 8",
       "category": "diamond",
       "photos": [
         {
-          "src": "Diamond_Series/DS - 8.jpg",
-          "alt": "Diamond Series 8"
+          "src": "vehicles/diamond-series/ds-08.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-08.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 8"
         }
       ],
       "description": "",
@@ -408,12 +644,14 @@
     },
     {
       "id": "diamond-10",
-      "title": "Diamond Series — No. 10",
+      "title": "Diamond Series: No. 10",
       "category": "diamond",
       "photos": [
         {
-          "src": "Diamond_Series/DS - 10.jpg",
-          "alt": "Diamond Series 10"
+          "src": "vehicles/diamond-series/ds-10.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-10.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 10"
         }
       ],
       "description": "",
@@ -421,12 +659,14 @@
     },
     {
       "id": "diamond-11",
-      "title": "Diamond Series — No. 11",
+      "title": "Diamond Series: No. 11",
       "category": "diamond",
       "photos": [
         {
-          "src": "Diamond_Series/DS - 11.jpg",
-          "alt": "Diamond Series 11"
+          "src": "vehicles/diamond-series/ds-11.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-11.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 11"
         }
       ],
       "description": "",
@@ -434,12 +674,14 @@
     },
     {
       "id": "diamond-12",
-      "title": "Diamond Series — No. 12",
+      "title": "Diamond Series: No. 12",
       "category": "diamond",
       "photos": [
         {
-          "src": "Diamond_Series/DS - 12.jpg",
-          "alt": "Diamond Series 12"
+          "src": "vehicles/diamond-series/ds-12.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-12.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 12"
         }
       ],
       "description": "",
@@ -447,12 +689,14 @@
     },
     {
       "id": "diamond-13",
-      "title": "Diamond Series — No. 13",
+      "title": "Diamond Series: No. 13",
       "category": "diamond",
       "photos": [
         {
-          "src": "Diamond_Series/DS - 13.jpg",
-          "alt": "Diamond Series 13"
+          "src": "vehicles/diamond-series/ds-13.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-13.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 13"
         }
       ],
       "description": "",
@@ -460,12 +704,314 @@
     },
     {
       "id": "diamond-14",
-      "title": "Diamond Series — No. 14",
+      "title": "Diamond Series: No. 14",
       "category": "diamond",
       "photos": [
         {
-          "src": "Diamond_Series/DS - 14.jpg",
-          "alt": "Diamond Series 14"
+          "src": "vehicles/diamond-series/ds-14.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-14.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 14"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-15",
+      "title": "Diamond Series: No. 15",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-15.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-15.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 15"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-16",
+      "title": "Diamond Series: No. 16",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-16.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-16.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 16"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-17",
+      "title": "Diamond Series: No. 17",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-17.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-17.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 17"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-19a",
+      "title": "Diamond Series: No. 19A",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-19a.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-19a.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 19A"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-19b",
+      "title": "Diamond Series: No. 19B",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-19b.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-19b.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 19B"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-20",
+      "title": "Diamond Series: No. 20",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-20.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-20.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 20"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-21",
+      "title": "Diamond Series: No. 21",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-21.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-21.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 21"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-22",
+      "title": "Diamond Series: No. 22",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-22.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-22.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 22"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-23",
+      "title": "Diamond Series: No. 23",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-23.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-23.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 23"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-24",
+      "title": "Diamond Series: No. 24",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-24.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-24.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 24"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-25",
+      "title": "Diamond Series: No. 25",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-25.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-25.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 25"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-26",
+      "title": "Diamond Series: No. 26",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-26.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-26.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 26"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-27",
+      "title": "Diamond Series: No. 27",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-27.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-27.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 27"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-28",
+      "title": "Diamond Series: No. 28",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-28.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-28.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 28"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-29",
+      "title": "Diamond Series: No. 29",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-29.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-29.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 29"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-33",
+      "title": "Diamond Series: No. 33",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-33.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-33.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 33"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-34",
+      "title": "Diamond Series: No. 34",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-34.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-34.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 34"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-7",
+      "title": "Diamond Series: No. 7 (scanned print)",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-07.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-07.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 7 (scanned print)"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-18",
+      "title": "Diamond Series: No. 18 (scanned print)",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-18.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-18.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 18 (scanned print)"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-31",
+      "title": "Diamond Series: No. 31 (scanned print)",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "vehicles/diamond-series/ds-31.jpg",
+          "thumb": "vehicles/diamond-series/thumbs/ds-31.jpg",
+          "label": "Side view",
+          "alt": "Diamond Series: No. 31 (scanned print)"
         }
       ],
       "description": "",

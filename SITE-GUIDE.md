@@ -17,7 +17,7 @@
 **Turn on the request form:** create a free form at formspree.io, set it to deliver to support@preferredcustomsohio.com, copy its URL (looks like `https://formspree.io/f/xxxxxxxx`) into `formEndpoint` in `js/config.js`. Until then the form opens the visitor's email app with their request filled in. In Formspree, also switch on its spam filtering/reCAPTCHA. The form already includes a hidden honeypot field. Note: Formspree's free plan does not take file uploads, so customers email reference photos.
 
 **Add a vehicle to the gallery:**
-1. Put the photos in a folder, e.g. `vehicles/columbus-fire-medic-12/`. Use lowercase names without spaces (`front.jpg`, `rear.jpg`, `driver.jpg`, `passenger.jpg`, `front-34.jpg`, `rear-34.jpg`, `roof.jpg`, `detail-1.jpg`). Resize to about 1600 px wide first, since camera originals are slow to load.
+1. Put the photos in a new folder under `vehicles/`, e.g. `vehicles/columbus-fire-medic-12/` (the existing 43 vehicles already live there as web-sized copies, with small copies in each `thumbs/` folder). Use lowercase names without spaces (`front.jpg`, `rear.jpg`, `driver.jpg`, `passenger.jpg`, `front-34.jpg`, `rear-34.jpg`, `roof.jpg`, `detail-1.jpg`). Resize to about 1600 px wide first, since camera originals are slow to load.
 2. Copy a block in `data/vehicles.json` and edit it:
 ```json
 {
@@ -36,7 +36,7 @@
 ```
 Photo order is carousel order; the first photo is the card cover. A vehicle with one photo automatically hides the arrows and thumbnails. Add `"thumb": "path/small.jpg"` to any photo to use a small image for the thumbnail strip. Put an eBay listing URL in `"ebay"` to show a "View on eBay" button. To add a category, add it to `categories` at the top. Watch the commas, because one missing comma breaks the whole gallery (jsonlint.com can check it).
 
-**Merge photos of the same vehicle:** the current entries are one photo each (except PC01, PC02, PC03 and PC05, which have driver and passenger views). If, for example, Miami-Dade Series 2 to 7 are different angles of one car, combine them into one entry's `photos` list.
+**Original photos:** the full-size camera originals in the repo root, `Miami_Dade_Pics/` and `Diamond_Series/` are no longer used by the site. Keep them as backups elsewhere and delete them from the repo when convenient to make it lighter.
 
 ## Publishing (GitHub Pages) and the domain
 Verified against GitHub's current docs (docs.github.com, "Managing a custom domain for your GitHub Pages site").

@@ -106,7 +106,12 @@
     $('#vCap').textContent = p.label || '';
     $('#vCount').textContent = 'Photo ' + (pIdx + 1) + ' of ' + n;
     $$('#vThumbs button').forEach(function (b, k) {
-      if (k === pIdx) { b.setAttribute('aria-current', 'true'); } else { b.removeAttribute('aria-current'); }
+      if (k === pIdx) {
+        b.setAttribute('aria-current', 'true');
+        // keep the active thumbnail visible in a long strip (scrolls the strip only, not the page)
+        var strip = b.parentNode;
+        strip.scrollLeft = b.offsetLeft - (strip.clientWidth - b.offsetWidth) / 2;
+      } else { b.removeAttribute('aria-current'); }
     });
     if (n > 1) { preload(v.photos[(pIdx + 1) % n].src); preload(v.photos[(pIdx - 1 + n) % n].src); }
   }
