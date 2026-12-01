@@ -1,0 +1,81 @@
+# Preferred Customs: site guide
+
+## What's in this folder
+| File | What it does |
+|---|---|
+| `index.html` | The page content (text, sections) |
+| `css/styles.css` | Look and layout |
+| `js/config.js` | **Links and settings** (eBay, Etsy, PayPal, form service). Edit this most often |
+| `js/main.js` | Gallery carousel, menu, request form behavior |
+| `data/vehicles.json` | **The gallery.** One entry per vehicle, with any number of photos |
+| `CNAME` | Tells GitHub Pages the custom domain. Do not delete |
+| `robots.txt`, `sitemap.xml` | Search engine files |
+
+## Common updates
+**Change a link (eBay, Etsy, PayPal, email):** edit `js/config.js`. Leave `etsyUrl` empty (`""`) and every Etsy link stays hidden.
+
+**Turn on the request form:** create a free form at formspree.io, set it to deliver to support@preferredcustomsohio.com, copy its URL (looks like `https://formspree.io/f/xxxxxxxx`) into `formEndpoint` in `js/config.js`. Until then the form opens the visitor's email app with their request filled in. In Formspree, also switch on its spam filtering/reCAPTCHA. The form already includes a hidden honeypot field. Note: Formspree's free plan does not take file uploads, so customers email reference photos.
+
+**Add a vehicle to the gallery:**
+1. Put the photos in a folder, e.g. `vehicles/columbus-fire-medic-12/`. Use lowercase names without spaces (`front.jpg`, `rear.jpg`, `driver.jpg`, `passenger.jpg`, `front-34.jpg`, `rear-34.jpg`, `roof.jpg`, `detail-1.jpg`). Resize to about 1600 px wide first, since camera originals are slow to load.
+2. Copy a block in `data/vehicles.json` and edit it:
+```json
+{
+  "id": "columbus-fire-medic-12",
+  "title": "Columbus Fire: Medic 12",
+  "category": "police",
+  "photos": [
+    { "src": "vehicles/columbus-fire-medic-12/front.jpg",     "label": "Front" },
+    { "src": "vehicles/columbus-fire-medic-12/driver.jpg",    "label": "Driver side" },
+    { "src": "vehicles/columbus-fire-medic-12/passenger.jpg", "label": "Passenger side" },
+    { "src": "vehicles/columbus-fire-medic-12/rear.jpg",      "label": "Rear" }
+  ],
+  "description": "Optional one-line description.",
+  "ebay": ""
+}
+```
+Photo order is carousel order; the first photo is the card cover. A vehicle with one photo automatically hides the arrows and thumbnails. Add `"thumb": "path/small.jpg"` to any photo to use a small image for the thumbnail strip. Put an eBay listing URL in `"ebay"` to show a "View on eBay" button. To add a category, add it to `categories` at the top. Watch the commas, because one missing comma breaks the whole gallery (jsonlint.com can check it).
+
+**Merge photos of the same vehicle:** the current entries are one photo each (except PC01, PC02, PC03 and PC05, which have driver and passenger views). If, for example, Miami-Dade Series 2 to 7 are different angles of one car, combine them into one entry's `photos` list.
+
+## Publishing (GitHub Pages) and the domain
+Verified against GitHub's current docs (docs.github.com, "Managing a custom domain for your GitHub Pages site").
+
+1. **Repo → Settings → Pages**: Source = *Deploy from a branch*, branch `main`, folder `/ (root)`. Save.
+2. **Add the custom domain first**: in the same Pages screen type `preferredcustomsohio.com` and Save (GitHub recommends doing this before DNS to prevent takeover). Consider also verifying the domain (Settings → Pages → Add a domain under your account) for extra protection.
+3. **DNS** (where you edit it is explained below). Remove any default/placeholder records for `@` and `www` first.
+
+| Type | Host / Name | Value |
+|---|---|---|
+| A | `@` | 185.199.108.153 |
+| A | `@` | 185.199.109.153 |
+| A | `@` | 185.199.110.153 |
+| A | `@` | 185.199.111.153 |
+| AAAA (optional) | `@` | 2606:50c0:8000::153 |
+| AAAA (optional) | `@` | 2606:50c0:8001::153 |
+| AAAA (optional) | `@` | 2606:50c0:8002::153 |
+| AAAA (optional) | `@` | 2606:50c0:8003::153 |
+| CNAME | `www` | `<your-github-username-or-org>.github.io` (no repo name) |
+
+The `<github-username>` is the account that owns the repo (the repo URL you gave me points to `chamomilexstudio`, so the value would be `chamomilexstudio.github.io`. Confirm that's the owner account). Don't use wildcard (`*`) records.
+
+4. **HTTPS**: after DNS propagates (up to 24 hours), tick **Enforce HTTPS** in Settings → Pages. It can take a while to appear.
+5. **Email safety**: do not touch existing `MX`, `TXT` (SPF, DKIM `google._domainkey`, verification), or `CNAME` records used by Google Workspace. You are only adding the `@` A/AAAA records and the `www` CNAME. If an old `A`/`CNAME` for `@` or `www` points to a Google Domains/Squarespace parking site, replace just those.
+
+### Where is the domain managed?
+Google Domains was shut down and its registrations were moved to **Squarespace Domains**. Squarespace states you can keep a domain there without using their website builder, and that it supports all DNS record types. So most likely you log in at domains.squarespace.com with the Google account that owned the domain, and edit DNS there (Domains → your domain → DNS Settings). You do **not** need to buy the domain again. You can confirm the registrar and current nameservers by looking up the domain at lookup.icann.org. Google Workspace email keeps working as long as the MX records stay.
+
+## Payments (PayPal)
+- The site never handles card data or PayPal secrets. The PayPal.Me link only appears in the "approved quotes" box.
+- A PayPal.Me link lets the payer type any amount, so for custom orders it's safer to email a **PayPal invoice** (PayPal → Invoicing) or a payment request for the exact quote amount, and quote the invoice number back to the customer. PayPal.Me works as a fallback.
+- Ready-to-ship items are sold and paid through eBay, so no PayPal buttons are needed on the site.
+- PayPal checkout buttons (client-side "Smart Buttons") are only needed if you later sell fixed-price items directly on the site. That needs a PayPal Business account and a client ID (public) from developer.paypal.com. Never put a *secret* key in the site files.
+
+## eBay and the website together
+eBay is where ready-to-ship models are found and bought. The website is the brand home, the proof of craftsmanship, and the only place custom commissions start. Every page points ready-to-ship buyers to eBay and custom buyers to the request form, so they don't compete.
+
+## Still needed from the owner
+- Etsy shop URL (or leave blank to hide it)
+- Formspree URL for the request form
+- Final wording for: Special/Limited Edition, Payment/Insurance, Shipping, cancellation/refund policy (search `CONFIRM WITH OWNER` in `index.html`)
+- Which photos are the same vehicle (to merge into multi-angle carousels), and new multi-angle photos

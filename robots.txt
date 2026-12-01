@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://preferredcustomsohio.com/sitemap.xml
