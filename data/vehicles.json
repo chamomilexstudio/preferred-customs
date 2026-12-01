@@ -1,0 +1,475 @@
+{
+  "_help": "To add a vehicle, copy one block below. 'photos' can hold as many images as you like (front, rear, driver, passenger, three-quarters, roof, details). Put an eBay listing URL in 'ebay' to show a 'View on eBay' button. See SITE-GUIDE.md.",
+  "categories": [
+    {
+      "id": "police",
+      "label": "Police & EMS",
+      "badge": "Police"
+    },
+    {
+      "id": "miami",
+      "label": "Miami-Dade",
+      "badge": "Miami-Dade"
+    },
+    {
+      "id": "diamond",
+      "label": "Diamond Series",
+      "badge": "Diamond Series"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "miami-dade-charger",
+      "title": "Miami-Dade Police — Dodge Charger",
+      "category": "miami",
+      "photos": [
+        {
+          "src": "Miami_Dade_Pics/P1010001.JPG",
+          "alt": "Miami-Dade Police Dodge Charger"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "miami-dade-2",
+      "title": "Miami-Dade Series — No. 2",
+      "category": "miami",
+      "photos": [
+        {
+          "src": "Miami_Dade_Pics/P1010002.JPG",
+          "alt": "Miami-Dade Series 2"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "miami-dade-3",
+      "title": "Miami-Dade Series — No. 3",
+      "category": "miami",
+      "photos": [
+        {
+          "src": "Miami_Dade_Pics/P1010003.JPG",
+          "alt": "Miami-Dade Series 3"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "miami-dade-4",
+      "title": "Miami-Dade Series — No. 4",
+      "category": "miami",
+      "photos": [
+        {
+          "src": "Miami_Dade_Pics/P1010004.JPG",
+          "alt": "Miami-Dade Series 4"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "miami-dade-5",
+      "title": "Miami-Dade Series — No. 5",
+      "category": "miami",
+      "photos": [
+        {
+          "src": "Miami_Dade_Pics/P1010005.JPG",
+          "alt": "Miami-Dade Series 5"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "miami-dade-6",
+      "title": "Miami-Dade Series — No. 6",
+      "category": "miami",
+      "photos": [
+        {
+          "src": "Miami_Dade_Pics/P1010006.JPG",
+          "alt": "Miami-Dade Series 6"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "miami-dade-7",
+      "title": "Miami-Dade Series — No. 7",
+      "category": "miami",
+      "photos": [
+        {
+          "src": "Miami_Dade_Pics/P1010007.JPG",
+          "alt": "Miami-Dade Series 7"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "cpd-1",
+      "title": "CPD Series — No. 1",
+      "category": "police",
+      "photos": [
+        {
+          "src": "CPD 1.JPG",
+          "alt": "CPD Series 1"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "cpd-2",
+      "title": "CPD Series — No. 2",
+      "category": "police",
+      "photos": [
+        {
+          "src": "CPD 2.JPG",
+          "alt": "CPD Series 2"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "chevy-caprice-l09",
+      "title": "Chevy Caprice — L09",
+      "category": "police",
+      "photos": [
+        {
+          "src": "PC - Chevy Caprise L09.JPG",
+          "alt": "Chevy Caprice L09"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "interceptor-664",
+      "title": "Ford Interceptor — Unit 664",
+      "category": "police",
+      "photos": [
+        {
+          "src": "PC - Interceptor 664.JPG",
+          "alt": "Ford Interceptor Unit 664"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "interceptor-81",
+      "title": "Ford Interceptor — Unit 81",
+      "category": "police",
+      "photos": [
+        {
+          "src": "PC - Interceptor 81.JPG",
+          "alt": "Ford Interceptor Unit 81"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "police-cruiser-pc01",
+      "title": "Police Cruiser PC01",
+      "category": "police",
+      "photos": [
+        {
+          "src": "PC01 Driver.jpg",
+          "label": "Driver side",
+          "alt": "Police Cruiser PC01, driver side"
+        },
+        {
+          "src": "PC01 Passenger.jpg",
+          "label": "Passenger side",
+          "alt": "Police Cruiser PC01, passenger side"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "police-cruiser-pc02",
+      "title": "Police Cruiser PC02",
+      "category": "police",
+      "photos": [
+        {
+          "src": "PC02 Driver.jpg",
+          "label": "Driver side",
+          "alt": "Police Cruiser PC02, driver side"
+        },
+        {
+          "src": "PC02 Passenger.jpg",
+          "label": "Passenger side",
+          "alt": "Police Cruiser PC02, passenger side"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "police-cruiser-pc03",
+      "title": "Police Cruiser PC03",
+      "category": "police",
+      "photos": [
+        {
+          "src": "PC03 Driver.jpg",
+          "label": "Driver side",
+          "alt": "Police Cruiser PC03, driver side"
+        },
+        {
+          "src": "PC03 Passenger.jpg",
+          "label": "Passenger side",
+          "alt": "Police Cruiser PC03, passenger side"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "police-cruiser-pc05",
+      "title": "Police Cruiser PC05",
+      "category": "police",
+      "photos": [
+        {
+          "src": "PC05 Driver.jpg",
+          "label": "Driver side",
+          "alt": "Police Cruiser PC05, driver side"
+        },
+        {
+          "src": "PC05 Passenger.jpg",
+          "label": "Passenger side",
+          "alt": "Police Cruiser PC05, passenger side"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "custom-cruiser-1",
+      "title": "Custom Police Cruiser — No. 1",
+      "category": "police",
+      "photos": [
+        {
+          "src": "P1010001.JPG",
+          "alt": "Custom Police Cruiser 1"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "custom-cruiser-2",
+      "title": "Custom Police Cruiser — No. 2",
+      "category": "police",
+      "photos": [
+        {
+          "src": "P1010002.JPG",
+          "alt": "Custom Police Cruiser 2"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "custom-emergency-3",
+      "title": "Custom Emergency Vehicle — No. 3",
+      "category": "police",
+      "photos": [
+        {
+          "src": "P1010003.JPG",
+          "alt": "Custom Emergency Vehicle 3"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "custom-emergency-5",
+      "title": "Custom Emergency Vehicle — No. 5",
+      "category": "police",
+      "photos": [
+        {
+          "src": "P1010005.JPG",
+          "alt": "Custom Emergency Vehicle 5"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "custom-emergency-8",
+      "title": "Custom Emergency Vehicle — No. 8",
+      "category": "police",
+      "photos": [
+        {
+          "src": "P1010008.JPG",
+          "alt": "Custom Emergency Vehicle 8"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-1",
+      "title": "Diamond Series — No. 1",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "Diamond_Series/DS - 1.jpg",
+          "alt": "Diamond Series 1"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-2",
+      "title": "Diamond Series — No. 2",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "Diamond_Series/DS - 2.jpg",
+          "alt": "Diamond Series 2"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-3",
+      "title": "Diamond Series — No. 3",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "Diamond_Series/DS - 3.jpg",
+          "alt": "Diamond Series 3"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-4",
+      "title": "Diamond Series — No. 4",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "Diamond_Series/DS - 4.jpg",
+          "alt": "Diamond Series 4"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-5",
+      "title": "Diamond Series — No. 5",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "Diamond_Series/DS - 5.jpg",
+          "alt": "Diamond Series 5"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-6",
+      "title": "Diamond Series — No. 6",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "Diamond_Series/DS - 6.jpg",
+          "alt": "Diamond Series 6"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-8",
+      "title": "Diamond Series — No. 8",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "Diamond_Series/DS - 8.jpg",
+          "alt": "Diamond Series 8"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-10",
+      "title": "Diamond Series — No. 10",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "Diamond_Series/DS - 10.jpg",
+          "alt": "Diamond Series 10"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-11",
+      "title": "Diamond Series — No. 11",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "Diamond_Series/DS - 11.jpg",
+          "alt": "Diamond Series 11"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-12",
+      "title": "Diamond Series — No. 12",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "Diamond_Series/DS - 12.jpg",
+          "alt": "Diamond Series 12"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-13",
+      "title": "Diamond Series — No. 13",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "Diamond_Series/DS - 13.jpg",
+          "alt": "Diamond Series 13"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    },
+    {
+      "id": "diamond-14",
+      "title": "Diamond Series — No. 14",
+      "category": "diamond",
+      "photos": [
+        {
+          "src": "Diamond_Series/DS - 14.jpg",
+          "alt": "Diamond Series 14"
+        }
+      ],
+      "description": "",
+      "ebay": ""
+    }
+  ]
+}
