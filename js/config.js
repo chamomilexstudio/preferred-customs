@@ -18,8 +18,7 @@ window.SITE_CONFIG = {
   // Where build requests are emailed if the form service is not set up yet.
   email: "support@preferredcustomsohio.com",
 
-  // Form service endpoint (Formspree), e.g. "https://formspree.io/f/abcdwxyz".
-  // Leave "" until the Formspree form exists. Until then the form opens the
-  // visitor's email app with their request pre-filled, so nothing is lost.
-  formEndpoint: ""
+  // Form service (Formspree). Build requests are emailed to the address set in the Formspree form.
+  // If this is ever set to "", the form opens the visitor's email app instead.
+  formEndpoint: "https://formspree.io/f/mvkaeryk"
 };
