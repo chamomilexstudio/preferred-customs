@@ -14,6 +14,7 @@
     });
     // Anything that needs Etsy stays hidden until an Etsy URL is configured
     $$('[data-requires="etsy"]').forEach(function (el) { el.hidden = !cfg.etsyUrl; });
+    $$('[data-requires="paypalme"]').forEach(function (el) { el.hidden = !(cfg.showPayPalMe && cfg.paypalMeUrl); });
     $$('[data-email]').forEach(function (el) {
       if (el.tagName === 'A') { el.href = 'mailto:' + cfg.email; }
       el.textContent = cfg.email;

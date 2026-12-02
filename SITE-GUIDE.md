@@ -87,3 +87,9 @@ Every model is made to order, so the site no longer promotes ready-to-ship items
 - New sections: Photo Guide, Agencies (group orders), Payment, Shipping & Policies (cancellations 24 h, UPS shipping, damaged orders 24 h).
 - Request form: scale field removed (1/24 only for now); phone and "ordering as" (individual or agency group order) added.
 - Search `index.html` for `TBD` (damaged-order email, currently support@) and `HIDDEN` (the availability table, hidden until the new vehicle and color list is ready).
+
+## Updated 12/2 (refinement pass)
+- Payment is invoice-first. To show the PayPal.Me button, set `showPayPalMe: true` in js/config.js (needs Eugene's OK).
+- Agency names: fill `agency` in data/vehicles.json only after Eugene verifies them.
+- privacy.html holds the data-handling notice; Eugene should approve its wording.
+- Full requirements/pending list: docs/REQUIREMENTS-CHECKLIST.md

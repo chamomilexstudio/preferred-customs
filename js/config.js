@@ -12,8 +12,11 @@ window.SITE_CONFIG = {
   // When ready, paste the full shop URL, e.g. "https://www.etsy.com/shop/YourShopName"
   etsyUrl: "",
 
-  // Used ONLY for approved quotes (see the Payment section of the site).
+  // Approved quotes are paid with an itemized PayPal invoice sent by email.
+  // PayPal.Me lets the payer type any amount, so its button stays hidden unless
+  // the owner approves showing it: set showPayPalMe to true.
   paypalMeUrl: "https://www.paypal.com/paypalme/preferredcustomsohio",
+  showPayPalMe: false,
 
   // Where build requests are emailed if the form service is not set up yet.
   email: "support@preferredcustomsohio.com",
