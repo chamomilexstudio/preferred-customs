@@ -52,7 +52,7 @@ nav.site-nav{background:var(--black);position:sticky;top:0;z-index:200;border-bo
 .nav-toggle.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
 .nav-toggle.open span:nth-child(2){opacity:0}
 .nav-toggle.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
-@media(max-width:980px){
+@media(max-width:1080px){
   .nav-toggle{display:flex}
   .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--black);padding:1rem 1.5rem 1.5rem;border-top:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.6)}
   .nav-links.open{display:flex}
@@ -73,6 +73,7 @@ nav.site-nav{background:var(--black);position:sticky;top:0;z-index:200;border-bo
 .hero-sub strong{color:var(--light)}
 .hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
 .hero-link{display:block;margin-top:1.2rem;font-size:.92rem;color:var(--grey)}
+.hero-link a{color:var(--light)}
 
 .stripe{height:8px;background:repeating-linear-gradient(90deg,var(--red) 0 30px,var(--black) 30px 60px,var(--silver) 60px 90px,var(--black) 90px 120px)}
 
@@ -113,6 +114,7 @@ nav.site-nav{background:var(--black);position:sticky;top:0;z-index:200;border-bo
 .note{margin-top:1.5rem;font-size:.9rem;color:var(--grey)}
 .note.center{text-align:center}
 .callout{background:rgba(184,74,58,.12);border:1px solid rgba(184,74,58,.45);border-radius:var(--radius);padding:1rem 1.2rem;color:var(--light);font-size:.94rem;margin-top:1.5rem}
+.callout-red{color:#ff6a5a;border-color:#ff6a5a;font-weight:700;font-size:1.05rem;letter-spacing:.3px}
 .table-wrap{overflow-x:auto;margin-top:1.5rem}
 table{width:100%;border-collapse:collapse;min-width:480px}
 th,td{padding:.7rem .8rem;border:1px solid #425463;text-align:left}
@@ -133,11 +135,17 @@ caption{text-align:left;color:var(--grey);font-size:.88rem;padding-bottom:.5rem}
 .vcard .count{position:absolute;right:.5rem;top:.5rem;background:rgba(15,25,33,.85);border:1px solid var(--line2);border-radius:4px;padding:.1rem .5rem;font-size:.72rem;font-family:'Oswald',sans-serif;letter-spacing:.5px;text-transform:uppercase}
 .vcap{padding:.65rem 1rem .8rem;border-top:2px solid var(--red)}
 .badge{display:inline-block;font-size:.66rem;font-family:'Oswald',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.5px;padding:.12rem .6rem;border-radius:3px;margin-bottom:.3rem}
-.badge-diamond{background:rgba(59,130,246,.2);color:#93c5fd}
+.badge-diamond{background:rgba(168,162,218,.2);color:#cfcaf5}
 .badge-police{background:rgba(234,179,8,.15);color:#fcd34d}
 .badge-miami{background:rgba(34,197,94,.15);color:#86efac}
+.badge-fire{background:rgba(239,68,68,.2);color:#fca5a5}
+.badge-ems{background:rgba(59,130,246,.22);color:#93c5fd}
 .badge-default{background:rgba(184,193,201,.18);color:var(--light)}
 .vname{display:block;font-size:.92rem;font-weight:600;color:var(--light)}
+.vagency{display:block;font-size:.82rem;color:var(--grey);margin-top:.1rem}
+.vagency:empty{display:none}
+.v-agency{color:var(--grey);font-size:.9rem;margin-top:.15rem}
+.v-agency:empty{display:none}
 .gallery-status{color:var(--grey);margin-bottom:1rem;font-size:.9rem}
 
 /* viewer (native dialog) */
@@ -197,3 +205,18 @@ footer p{margin-top:.3rem}
 footer a{color:var(--light);text-decoration:underline}
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* photo guide */
+.sub-title{font-family:'Oswald',sans-serif;font-size:1.15rem;text-transform:uppercase;letter-spacing:.5px;margin-bottom:1rem}
+.shots{display:grid;grid-template-columns:repeat(5,1fr);gap:.9rem}
+.shots figure{background:var(--steel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;min-width:0}
+.shots img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#101820}
+.shots figcaption{padding:.6rem .8rem .8rem;font-size:.84rem;color:var(--grey);border-top:2px solid var(--red)}
+.shots figcaption strong{display:block;color:var(--light);font-size:.92rem}
+@media(max-width:900px){.shots{grid-template-columns:repeat(2,1fr)}.shots figure:last-child{grid-column:1/-1}}
+
+.grid-steps{grid-template-columns:repeat(3,1fr)}
+@media(max-width:860px){.grid-steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid-steps{grid-template-columns:1fr}}
+.grid-quad{grid-template-columns:repeat(2,1fr)}
+@media(max-width:700px){.grid-quad{grid-template-columns:1fr}}

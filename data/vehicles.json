@@ -1,27 +1,36 @@
 {
-  "_help": "To add a vehicle, copy one block. 'photos' can hold as many images as you like; the first is the cover. 'thumb' is optional (a small copy for fast loading). Put an eBay listing URL in 'ebay' to show a 'View on eBay' button. See SITE-GUIDE.md.",
+  "_help": "To add a vehicle, copy one block. 'agency' is the line shown under the title (for example: Columbus, OH Regular Patrol). 'category' is law, fire, ems or special. 'photos' can hold as many images as you like; the first is the cover. See SITE-GUIDE.md.",
   "categories": [
     {
-      "id": "police",
-      "label": "Police & EMS",
-      "badge": "Police"
+      "id": "law",
+      "label": "Law Enforcement",
+      "badge": "Law Enforcement"
     },
     {
-      "id": "miami",
-      "label": "Miami-Dade",
-      "badge": "Miami-Dade"
+      "id": "fire",
+      "label": "Fire",
+      "badge": "Fire",
+      "empty": "Fire photos are being added. Send us your department's apparatus and we'll build it."
     },
     {
-      "id": "diamond",
-      "label": "Diamond Series",
-      "badge": "Diamond Series"
+      "id": "ems",
+      "label": "EMS",
+      "badge": "EMS",
+      "empty": "EMS photos are being added. Send us your agency's unit and we'll build it."
+    },
+    {
+      "id": "special",
+      "label": "Special / Limited Editions",
+      "badge": "Special Edition",
+      "empty": "No special or limited editions are posted right now. Check back soon."
     }
   ],
   "vehicles": [
     {
       "id": "crown-vic-unit-81",
       "title": "Crown Victoria: Unit 81",
-      "category": "police",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/crown-vic-unit-81/01-passenger-side.jpg",
@@ -144,7 +153,8 @@
     {
       "id": "crown-vic-unit-94",
       "title": "Crown Victoria: Unit 94",
-      "category": "police",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/crown-vic-unit-94/01-front-three-quarter-driver-side.jpg",
@@ -189,7 +199,8 @@
     {
       "id": "crown-vic-unit-664",
       "title": "Crown Victoria: Unit 664, Freeway Patrol",
-      "category": "police",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/crown-vic-unit-664/01-passenger-side.jpg",
@@ -246,7 +257,8 @@
     {
       "id": "crown-vic-unit-22",
       "title": "Crown Victoria: Unit 22",
-      "category": "police",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/crown-vic-unit-22/01-front-three-quarter-passenger-side.jpg",
@@ -267,7 +279,8 @@
     {
       "id": "crown-vic-unit-605",
       "title": "Crown Victoria: Unit 605, Freeway Patrol",
-      "category": "police",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/crown-vic-unit-605/01-front-three-quarter-passenger-side.jpg",
@@ -288,7 +301,8 @@
     {
       "id": "caprice-unit-63",
       "title": "Chevrolet Caprice: Unit 63",
-      "category": "police",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/caprice-unit-63/01-front-three-quarter-passenger-side.jpg",
@@ -309,7 +323,8 @@
     {
       "id": "caprice-unit-l09",
       "title": "Chevrolet Caprice: Unit L09",
-      "category": "police",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/caprice-unit-l09/01-front-three-quarter-driver-side.jpg",
@@ -348,7 +363,8 @@
     {
       "id": "toledo-police-crown-vic",
       "title": "Toledo Police: Crown Victoria",
-      "category": "police",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/toledo-police-crown-vic/01-front-three-quarter-driver-side.jpg",
@@ -399,7 +415,8 @@
     {
       "id": "plain-white-base-vehicle",
       "title": "Plain White Base Vehicle",
-      "category": "police",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/plain-white-base-vehicle/01-passenger-side.jpg",
@@ -426,7 +443,8 @@
     {
       "id": "fleet-units-81-664-l09",
       "title": "Group Photos: Units 81, 664 & L09",
-      "category": "police",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/fleet-units-81-664-l09/01-three-cruisers-together.jpg",
@@ -489,7 +507,8 @@
     {
       "id": "miami-dade-charger",
       "title": "Miami-Dade Police: Dodge Charger",
-      "category": "miami",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/miami-dade-charger/01-front-three-quarter-passenger-side.jpg",
@@ -540,7 +559,8 @@
     {
       "id": "diamond-1",
       "title": "Diamond Series: No. 1",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-01.jpg",
@@ -555,7 +575,8 @@
     {
       "id": "diamond-2",
       "title": "Diamond Series: No. 2",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-02.jpg",
@@ -570,7 +591,8 @@
     {
       "id": "diamond-3",
       "title": "Diamond Series: No. 3",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-03.jpg",
@@ -585,7 +607,8 @@
     {
       "id": "diamond-4",
       "title": "Diamond Series: No. 4",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-04.jpg",
@@ -600,7 +623,8 @@
     {
       "id": "diamond-5",
       "title": "Diamond Series: No. 5",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-05.jpg",
@@ -615,7 +639,8 @@
     {
       "id": "diamond-6",
       "title": "Diamond Series: No. 6",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-06.jpg",
@@ -630,7 +655,8 @@
     {
       "id": "diamond-8",
       "title": "Diamond Series: No. 8",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-08.jpg",
@@ -645,7 +671,8 @@
     {
       "id": "diamond-10",
       "title": "Diamond Series: No. 10",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-10.jpg",
@@ -660,7 +687,8 @@
     {
       "id": "diamond-11",
       "title": "Diamond Series: No. 11",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-11.jpg",
@@ -675,7 +703,8 @@
     {
       "id": "diamond-12",
       "title": "Diamond Series: No. 12",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-12.jpg",
@@ -690,7 +719,8 @@
     {
       "id": "diamond-13",
       "title": "Diamond Series: No. 13",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-13.jpg",
@@ -705,7 +735,8 @@
     {
       "id": "diamond-14",
       "title": "Diamond Series: No. 14",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-14.jpg",
@@ -720,7 +751,8 @@
     {
       "id": "diamond-15",
       "title": "Diamond Series: No. 15",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-15.jpg",
@@ -735,7 +767,8 @@
     {
       "id": "diamond-16",
       "title": "Diamond Series: No. 16",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-16.jpg",
@@ -750,7 +783,8 @@
     {
       "id": "diamond-17",
       "title": "Diamond Series: No. 17",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-17.jpg",
@@ -765,7 +799,8 @@
     {
       "id": "diamond-19a",
       "title": "Diamond Series: No. 19A",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-19a.jpg",
@@ -780,7 +815,8 @@
     {
       "id": "diamond-19b",
       "title": "Diamond Series: No. 19B",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-19b.jpg",
@@ -795,7 +831,8 @@
     {
       "id": "diamond-20",
       "title": "Diamond Series: No. 20",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-20.jpg",
@@ -810,7 +847,8 @@
     {
       "id": "diamond-21",
       "title": "Diamond Series: No. 21",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-21.jpg",
@@ -825,7 +863,8 @@
     {
       "id": "diamond-22",
       "title": "Diamond Series: No. 22",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-22.jpg",
@@ -840,7 +879,8 @@
     {
       "id": "diamond-23",
       "title": "Diamond Series: No. 23",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-23.jpg",
@@ -855,7 +895,8 @@
     {
       "id": "diamond-24",
       "title": "Diamond Series: No. 24",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-24.jpg",
@@ -870,7 +911,8 @@
     {
       "id": "diamond-25",
       "title": "Diamond Series: No. 25",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-25.jpg",
@@ -885,7 +927,8 @@
     {
       "id": "diamond-26",
       "title": "Diamond Series: No. 26",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-26.jpg",
@@ -900,7 +943,8 @@
     {
       "id": "diamond-27",
       "title": "Diamond Series: No. 27",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-27.jpg",
@@ -915,7 +959,8 @@
     {
       "id": "diamond-28",
       "title": "Diamond Series: No. 28",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-28.jpg",
@@ -930,7 +975,8 @@
     {
       "id": "diamond-29",
       "title": "Diamond Series: No. 29",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-29.jpg",
@@ -945,7 +991,8 @@
     {
       "id": "diamond-33",
       "title": "Diamond Series: No. 33",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-33.jpg",
@@ -960,7 +1007,8 @@
     {
       "id": "diamond-34",
       "title": "Diamond Series: No. 34",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-34.jpg",
@@ -975,7 +1023,8 @@
     {
       "id": "diamond-7",
       "title": "Diamond Series: No. 7 (scanned print)",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-07.jpg",
@@ -990,7 +1039,8 @@
     {
       "id": "diamond-18",
       "title": "Diamond Series: No. 18 (scanned print)",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-18.jpg",
@@ -1005,7 +1055,8 @@
     {
       "id": "diamond-31",
       "title": "Diamond Series: No. 31 (scanned print)",
-      "category": "diamond",
+      "agency": "",
+      "category": "law",
       "photos": [
         {
           "src": "vehicles/diamond-series/ds-31.jpg",

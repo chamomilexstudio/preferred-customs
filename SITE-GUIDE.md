@@ -23,7 +23,8 @@
 {
   "id": "columbus-fire-medic-12",
   "title": "Columbus Fire: Medic 12",
-  "category": "police",
+  "agency": "Columbus, OH Regular Patrol",
+  "category": "law",
   "photos": [
     { "src": "vehicles/columbus-fire-medic-12/front.jpg",     "label": "Front" },
     { "src": "vehicles/columbus-fire-medic-12/driver.jpg",    "label": "Driver side" },
@@ -34,7 +35,7 @@
   "ebay": ""
 }
 ```
-Photo order is carousel order; the first photo is the card cover. A vehicle with one photo automatically hides the arrows and thumbnails. Add `"thumb": "path/small.jpg"` to any photo to use a small image for the thumbnail strip. Put an eBay listing URL in `"ebay"` to show a "View on eBay" button. To add a category, add it to `categories` at the top. Watch the commas, because one missing comma breaks the whole gallery (jsonlint.com can check it).
+Photo order is carousel order; the first photo is the card cover. A vehicle with one photo automatically hides the arrows and thumbnails. Add `"thumb": "path/small.jpg"` to any photo to use a small image for the thumbnail strip. Put an eBay listing URL in `"ebay"` to show a "View on eBay" button. `agency` is the line shown under the vehicle's name (leave it `""` to hide it). `category` is one of `law`, `fire`, `ems` or `special` (Special / Limited Editions). Empty categories show a friendly "photos are being added" message. Watch the commas, because one missing comma breaks the whole gallery (jsonlint.com can check it).
 
 **Original photos:** the full-size camera originals in the repo root, `Miami_Dade_Pics/` and `Diamond_Series/` are no longer used by the site. Keep them as backups elsewhere and delete them from the repo when convenient to make it lighter.
 
@@ -68,14 +69,21 @@ Google Domains was shut down and its registrations were moved to **Squarespace D
 ## Payments (PayPal)
 - The site never handles card data or PayPal secrets. The PayPal.Me link only appears in the "approved quotes" box.
 - A PayPal.Me link lets the payer type any amount, so for custom orders it's safer to email a **PayPal invoice** (PayPal → Invoicing) or a payment request for the exact quote amount, and quote the invoice number back to the customer. PayPal.Me works as a fallback.
-- Ready-to-ship items are sold and paid through eBay, so no PayPal buttons are needed on the site.
+- Custom orders are paid in full, after the customer approves the written quote. The PayPal.Me link sits in the "Quotes & payment" card.
 - PayPal checkout buttons (client-side "Smart Buttons") are only needed if you later sell fixed-price items directly on the site. That needs a PayPal Business account and a client ID (public) from developer.paypal.com. Never put a *secret* key in the site files.
 
-## eBay and the website together
-eBay is where ready-to-ship models are found and bought. The website is the brand home, the proof of craftsmanship, and the only place custom commissions start. Every page points ready-to-ship buyers to eBay and custom buyers to the request form, so they don't compete.
+## eBay
+Every model is made to order, so the site no longer promotes ready-to-ship items. eBay appears only as a quiet "Also find us on eBay" link (announcement bar, hero note, order section, contact and footer). Change or remove it in `js/config.js` and `index.html`.
 
 ## Still needed from the owner
 - Etsy shop URL (or leave blank to hide it)
 - Formspree URL for the request form
 - Final wording for: Special/Limited Edition, Payment/Insurance, Shipping, cancellation/refund policy (search `CONFIRM WITH OWNER` in `index.html`)
 - Which photos are the same vehicle (to merge into multi-angle carousels), and new multi-angle photos
+
+## Updated 12/1 (owner's change list)
+- Gallery is split into Law Enforcement, Fire, EMS and Special / Limited Editions. Fire, EMS and Special are empty until photos are added.
+- Ordering flow: request, photos, quote (cost and delivery time from pending builds), approve and pay in full, build, UPS shipping. Deposit and ready-to-ship wording was removed.
+- New sections: Photo Guide, Agencies (group orders), Payment, Shipping & Policies (cancellations 24 h, UPS shipping, damaged orders 24 h).
+- Request form: scale field removed (1/24 only for now); phone and "ordering as" (individual or agency group order) added.
+- Search `index.html` for `TBD` (damaged-order email, currently support@) and `HIDDEN` (the availability table, hidden until the new vehicle and color list is ready).

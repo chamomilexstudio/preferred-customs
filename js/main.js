@@ -45,6 +45,8 @@
     return data.categories.filter(function (c) { return c.id === id; })[0] || { id: id, label: id, badge: id };
   }
   function enc(src) { return encodeURI(src); }
+  // Category id -> badge color class
+  function badgeKey(id) { return { law: 'police', fire: 'fire', ems: 'ems', special: 'diamond' }[id] || 'default'; }
 
   function renderGrid(filter) {
     var grid = $('#galleryGrid');
@@ -60,17 +62,21 @@
       var count = v.photos.length > 1 ? '<span class="count">' + v.photos.length + ' photos</span>' : '';
       b.innerHTML =
         '<div class="ph"><img loading="lazy" decoding="async" width="800" height="600" alt="">' + count + '</div>' +
-        '<div class="vcap"><span class="badge badge-' + (['diamond', 'police', 'miami'].indexOf(v.category) > -1 ? v.category : 'default') + '"></span>' +
-        '<span class="vname"></span></div>';
+        '<div class="vcap"><span class="badge badge-' + badgeKey(v.category) + '"></span>' +
+        '<span class="vname"></span><span class="vagency"></span></div>';
       var img = $('img', b);
       img.src = enc(first.thumb || first.src || '');
       img.alt = first.alt || v.title;
       $('.badge', b).textContent = cat.badge || cat.label;
       $('.vname', b).textContent = v.title;
+      $('.vagency', b).textContent = v.agency || '';
       b.addEventListener('click', function () { openViewer(i); });
       grid.appendChild(b);
     });
-    $('#galleryStatus').textContent = visible.length + ' model' + (visible.length === 1 ? '' : 's') + ' shown';
+    var info = catInfo(filter);
+    $('#galleryStatus').textContent = visible.length
+      ? visible.length + ' model' + (visible.length === 1 ? '' : 's') + ' shown'
+      : (info.empty || 'New photos are being added to this category.');
   }
 
   function renderFilters() {
@@ -121,7 +127,8 @@
     $('#vTitle').textContent = v.title;
     var badge = $('#vBadge');
     badge.textContent = cat.badge || cat.label;
-    badge.className = 'badge badge-' + (['diamond', 'police', 'miami'].indexOf(v.category) > -1 ? v.category : 'default');
+    badge.className = 'badge badge-' + badgeKey(v.category);
+    $('#vAgency').textContent = v.agency || '';
     $('#vDesc').textContent = v.description || '';
     dlg.classList.toggle('single', n < 2);
     var th = $('#vThumbs');
@@ -215,11 +222,12 @@
         'CUSTOM BUILD REQUEST',
         'Name: ' + f('first_name') + ' ' + f('last_name'),
         'Email: ' + f('email'),
+        'Phone: ' + f('phone'),
+        'Ordering as: ' + f('order_type'),
         'Department / agency: ' + f('department'),
         'City / state: ' + f('city_state'),
         'Vehicle type: ' + f('vehicle_type'),
         'Make / model / year: ' + f('vehicle_details'),
-        'Scale: ' + f('scale'),
         'Quantity: ' + f('quantity'),
         'Unit number / ID: ' + f('unit_number'),
         'Desired timeframe: ' + f('timeframe'),
