@@ -278,7 +278,7 @@
     if (!form || !list || !template) return;
     var add = $('#addAgencyVehicle'), submit = $('#agencySubmit'), ok = $('#agencyOk'), err = $('#agencyErr'), nextId = 0;
     function update() {
-      var rows = $('.agency-vehicle', list), total = 0;
+      var rows = $$('.agency-vehicle', list), total = 0;
       rows.forEach(function (row, i) {
         $('[data-line]', row).textContent = i + 1;
         $('[data-remove]', row).disabled = rows.length === 1;
@@ -291,7 +291,7 @@
     function append() {
       if (list.children.length >= 100) return;
       var row = template.content.firstElementChild.cloneNode(true), id = ++nextId;
-      $('[data-field]', row).forEach(function (input) {
+      $$('[data-field]', row).forEach(function (input) {
         input.id = 'agency-vehicle-' + id + '-' + input.dataset.field;
         $('[data-for="' + input.dataset.field + '"]', row).htmlFor = input.id;
       });
@@ -307,7 +307,7 @@
       if (!form.reportValidity() || submit.disabled) return;
       var fd = new FormData(form);
       if (fd.get('_gotcha')) return;
-      var total = 0, rows = $('.agency-vehicle', list).map(function (row, i) {
+      var total = 0, rows = $$('.agency-vehicle', list).map(function (row, i) {
         var get = function (field) { return $('[data-field="' + field + '"]', row).value.trim(); };
         var q = Number(get('quantity')); total += q;
         return ['Vehicle ' + (i + 1), 'Type: ' + get('type'), 'Make / model / year: ' + get('details'), 'Quantity: ' + q, 'Unit / ID: ' + get('unit'), 'Customization: ' + get('notes')].join('\n');
