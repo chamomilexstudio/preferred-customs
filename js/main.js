@@ -147,7 +147,10 @@
       });
     }
     var ebay = $('#vEbay');
-    if (v.ebay) { ebay.href = v.ebay; ebay.hidden = false; } else { ebay.hidden = true; }
+    var restricted = v.staffOnly === true || (typeof v.publicAvailableAfter === 'string' && (!/^\d{4}-\d{2}-\d{2}$/.test(v.publicAvailableAfter) || new Date().toISOString().slice(0,10) < v.publicAvailableAfter));
+    $('#vRequest').hidden = restricted;
+    $('#vDesc').textContent = (v.description || '') + (restricted ? ' — ' + (v.staffOnly ? 'Staff-only replica; not available to the public.' : 'Agency priority period; not yet available to the public.') : '');
+    if (v.ebay && !restricted) { ebay.href = v.ebay; ebay.hidden = false; } else { ebay.hidden = true; ebay.removeAttribute('href'); }
     $('#vVehNav').hidden = visible.length < 2;
     showPhoto(0);
   }
@@ -270,7 +273,61 @@
     });
   }
 
+  function initAgencyForm() {
+    var form = $('#agencyForm'), list = $('#agencyVehicles'), template = $('#agencyVehicleTemplate');
+    if (!form || !list || !template) return;
+    var add = $('#addAgencyVehicle'), submit = $('#agencySubmit'), ok = $('#agencyOk'), err = $('#agencyErr'), nextId = 0;
+    function update() {
+      var rows = $('.agency-vehicle', list), total = 0;
+      rows.forEach(function (row, i) {
+        $('[data-line]', row).textContent = i + 1;
+        $('[data-remove]', row).disabled = rows.length === 1;
+        var q = Number($('[data-field="quantity"]', row).value);
+        if (Number.isSafeInteger(q) && q > 0) total += q;
+      });
+      $('#agencyTotal').textContent = 'Total replicas: ' + total;
+      add.disabled = rows.length >= 100;
+    }
+    function append() {
+      if (list.children.length >= 100) return;
+      var row = template.content.firstElementChild.cloneNode(true), id = ++nextId;
+      $('[data-field]', row).forEach(function (input) {
+        input.id = 'agency-vehicle-' + id + '-' + input.dataset.field;
+        $('[data-for="' + input.dataset.field + '"]', row).htmlFor = input.id;
+      });
+      $('[data-remove]', row).addEventListener('click', function () { if (list.children.length > 1) { row.remove(); update(); add.focus(); } });
+      list.appendChild(row); update();
+      return row;
+    }
+    add.addEventListener('click', function () { var row = append(); if (row) $('select', row).focus(); });
+    list.addEventListener('input', update);
+    append(); submit.disabled = false;
+    form.addEventListener('submit', function (event) {
+      event.preventDefault(); ok.classList.remove('show'); err.classList.remove('show');
+      if (!form.reportValidity() || submit.disabled) return;
+      var fd = new FormData(form);
+      if (fd.get('_gotcha')) return;
+      var total = 0, rows = $('.agency-vehicle', list).map(function (row, i) {
+        var get = function (field) { return $('[data-field="' + field + '"]', row).value.trim(); };
+        var q = Number(get('quantity')); total += q;
+        return ['Vehicle ' + (i + 1), 'Type: ' + get('type'), 'Make / model / year: ' + get('details'), 'Quantity: ' + q, 'Unit / ID: ' + get('unit'), 'Customization: ' + get('notes')].join('\n');
+      });
+      fd.set('vehicle_configurations', rows.join('\n\n'));
+      fd.set('total_quantity', String(total));
+      fd.set('_subject', 'Agency / department group order request - Preferred Customs');
+      if (!cfg.formEndpoint) { err.classList.add('show'); return; }
+      submit.disabled = true; submit.textContent = 'Sending…';
+      fetch(cfg.formEndpoint, { method: 'POST', body: fd, headers: { Accept: 'application/json' } })
+        .then(function (r) {
+          if (!r.ok) throw new Error('Request failed');
+          form.reset(); list.textContent = ''; append(); ok.classList.add('show');
+        })
+        .catch(function () { err.classList.add('show'); })
+        .finally(function () { submit.disabled = false; submit.textContent = 'Submit Group Order Request'; });
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
-    applyLinks(); initNav(); initGallery(); initForm();
+    applyLinks(); initNav(); initGallery(); initForm(); initAgencyForm();
   });
 })();

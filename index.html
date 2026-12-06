@@ -149,6 +149,7 @@
   <div class="container">
     <h2 class="section-title">The <span>Gallery</span></h2><div class="section-rule"></div>
     <p class="section-intro">Browse by service: Law Enforcement, Fire, EMS and Special / Limited Editions. Select any model to see every photo we have of it, then tell us about your own build.</p>
+    <p class="note"><strong>Special / Limited Editions:</strong> Each Special / Limited Edition custom ordered includes a display case. Display case styles will vary.</p>
     <p class="callout callout-note"><strong>Examples of our work.</strong> The models shown here demonstrate our craftsmanship and are not necessarily available inventory. Every model is made to order.</p>
     <div class="filter-bar" id="filterBar" role="group" aria-label="Filter the gallery"></div>
     <p class="gallery-status" id="galleryStatus" aria-live="polite">Loading gallery…</p>
@@ -218,7 +219,41 @@
       <div class="card"><h3>Photos for every vehicle</h3><p>All required vehicle photos and information are the same as when ordering individually. Every vehicle you want replicated needs its own photos and information. See the <a href="#photos" style="text-decoration:underline">Photo Guide</a>.</p></div>
       <div class="card"><h3>Include in your request</h3><ul><li>Department / agency name</li><li>City and state</li><li>Contact person: name, phone, email</li><li>Vehicle type and year, if known</li><li>Quantity</li><li>Unit designation and special markings</li></ul></div>
     </div>
-    <p class="note">Start with the <a href="#contact" style="text-decoration:underline">build request form</a> and choose "Agency / department group order".</p>
+    <div class="grid grid-3" style="margin-top:1rem">
+      <div class="card"><h3>30-day professional courtesy</h3><p>We will display your completed agency or department replicas on our website, but they will not be available to the public until 30 days after your order has been completed and delivered. This allows your personnel to purchase and receive their custom replicas first, before they are available to other collectors.</p></div>
+      <div class="card"><h3>Staff-only exclusivity</h3><p>If your agency or department wishes to restrict the sale of its vehicle replicas to staff only, we will complete a separate exclusivity agreement. A fee applies and will be provided during the ordering process.</p></div>
+      <div class="card"><h3>Protection of agency graphics</h3><p>We will not alter or use your agency or department graphics on other projects or requests without a written request or permission and approval from your Chief or Assistant Chief.</p></div>
+    </div>
+    <div class="card agency-order" id="agency-order">
+      <h3>Agency / Department Group Order Request</h3>
+      <p>Submit one request for your entire department. For identical replicas, enter the total quantity on one vehicle line. Add a separate line for each different vehicle, unit number or customization. We will review the request and provide a quote before payment.</p>
+      <form class="contact-form" id="agencyForm" action="https://formspree.io/f/mvkaeryk" method="POST">
+        <div class="hp" aria-hidden="true"><label for="agencyGotcha">Leave this field empty</label><input id="agencyGotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" name="order_type" value="Agency / department group order">
+        <div class="fieldset-title">Agency and designated contact</div>
+        <div class="row"><div><label for="agencyDept">Agency / department *</label><input id="agencyDept" name="department" required autocomplete="organization"></div><div><label for="agencyCity">City and state *</label><input id="agencyCity" name="city_state" required></div></div>
+        <div class="row"><div><label for="agencyFirst">Contact first name *</label><input id="agencyFirst" name="first_name" required autocomplete="given-name"></div><div><label for="agencyLast">Contact last name *</label><input id="agencyLast" name="last_name" required autocomplete="family-name"></div></div>
+        <div class="row"><div><label for="agencyEmail">Email *</label><input id="agencyEmail" name="email" type="email" required autocomplete="email"></div><div><label for="agencyPhone">Phone *</label><input id="agencyPhone" name="phone" type="tel" required autocomplete="tel"></div></div>
+        <div class="row"><div><label for="agencyTime">Desired timeframe</label><input id="agencyTime" name="timeframe" placeholder="e.g. by March"></div><div><label for="agencyExclusive">Replica sales preference</label><select id="agencyExclusive" name="sales_preference"><option>Standard 30-day professional courtesy</option><option>Staff-only exclusivity — request agreement and fee quote</option></select></div></div>
+        <div class="fieldset-title">Vehicle configurations</div>
+        <div id="agencyVehicles"></div>
+        <div class="agency-actions"><button type="button" class="btn btn-outline btn-sm" id="addAgencyVehicle">+ Add another vehicle</button><strong id="agencyTotal" aria-live="polite">Total replicas: 1</strong></div>
+        <div><label for="agencyNotes">Department-wide instructions / notes</label><textarea id="agencyNotes" name="message" placeholder="Delivery requirements, common markings or other instructions."></textarea></div>
+        <div class="what-next"><strong>Reference photos and approval</strong>Email the driver side, front, passenger side, rear and roof photos for each distinct vehicle to <span data-email>support@preferredcustomsohio.com</span> after submitting. Label photos with the vehicle line number or unit ID. See our <a href="#photos">Photo Guide</a>. Staff-only exclusivity is subject to a separate agreement and quoted fee.</div>
+        <p class="privacy-note">This is a quote request only; no payment is taken here. See our <a href="privacy.html">Privacy &amp; Data Handling</a>.</p>
+        <button type="submit" class="btn btn-red" id="agencySubmit" style="align-self:flex-start" disabled>Submit Group Order Request</button>
+        <noscript><p>JavaScript is required to build a group request. Please email us directly with the details of each vehicle.</p></noscript>
+        <div class="msg ok" id="agencyOk" role="status">Group request received! Please email the reference photos for each vehicle. We will review your request and send a quote.</div>
+        <div class="msg err" id="agencyErr" role="alert">Your request was not sent. Your entries are still here. Please try again or email us directly.</div>
+      </form>
+    </div>
+    <template id="agencyVehicleTemplate"><fieldset class="agency-vehicle">
+      <legend>Vehicle <span data-line></span></legend>
+      <div class="row"><div><label data-for="type">Vehicle type *</label><select data-field="type" required><option value="">Select one</option><option>Police cruiser</option><option>Sheriff's vehicle</option><option>Fire apparatus</option><option>EMS / medic unit</option><option>Battalion / chief's vehicle</option><option>Other / custom</option></select></div><div><label data-for="details">Make / model / year *</label><input data-field="details" required placeholder="e.g. Ford Explorer, 2016"></div></div>
+      <div class="row"><div><label data-for="quantity">Quantity *</label><input data-field="quantity" type="number" min="1" step="1" value="1" required inputmode="numeric"></div><div><label data-for="unit">Unit number / ID</label><input data-field="unit" placeholder="e.g. Unit 664"></div></div>
+      <div><label data-for="notes">Customization requests and notes *</label><textarea data-field="notes" required placeholder="Colors, markings, logos and any details."></textarea></div>
+      <button type="button" class="btn btn-outline btn-sm" data-remove>Remove vehicle</button>
+    </fieldset></template>
     <!-- HIDDEN until Eugene sends the updated list of available diecast vehicles and colors (the old list has changed). Restore or replace this table when ready.
     <div class="table-wrap">
       <table>
@@ -248,6 +283,7 @@
         <p style="margin-top:.6rem">Please pay only an invoice that matches a quote we sent you. If you haven't received a quote, please don't send a payment.</p>
         <a class="btn btn-silver btn-sm" href="https://www.paypal.com/paypalme/preferredcustomsohio" data-link="paypal" data-requires="paypalme" hidden target="_blank" rel="noopener" style="margin-top:1rem">Pay an approved quote ↗</a>
       </div>
+      <div class="card"><h3>Special / Limited Editions</h3><p>Each Special / Limited Edition custom ordered includes a display case. Display case styles will vary.</p></div>
       <div class="card">
         <h3>Cancellations</h3>
         <p>A cancellation <strong>must</strong> be requested no later than 24 hours after your order is placed and payment is received.</p>
@@ -316,11 +352,12 @@
             <label for="ordertype">I'm ordering as</label>
             <select id="ordertype" name="order_type">
               <option>An individual</option>
-              <option>Agency / department group order</option>
+              
             </select>
           </div>
 
-          <div class="fieldset-title">Department / agency (group orders: your contact person)</div>
+          <p class="note">Ordering for multiple personnel or vehicles? <a href="#agency-order" style="text-decoration:underline">Use the agency / department group order form.</a></p>
+          <div class="fieldset-title">Department / agency</div>
           <div><label for="department">Department / organization</label><input type="text" id="department" name="department" placeholder="e.g. Hilliard Division of Police"></div>
           <div><label for="citystate">City and state</label><input type="text" id="citystate" name="city_state" placeholder="e.g. Hilliard, OH"></div>
 

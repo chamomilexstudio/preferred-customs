@@ -93,3 +93,9 @@ Every model is made to order, so the site no longer promotes ready-to-ship items
 - Agency names: fill `agency` in data/vehicles.json only after Eugene verifies them.
 - privacy.html holds the data-handling notice; Eugene should approve its wording.
 - Full requirements/pending list: docs/REQUIREMENTS-CHECKLIST.md
+
+## Agency group requests and availability
+
+The separate agency form uses the existing request endpoint. One coordinator can enter up to 100 distinct vehicle configurations, with a quantity for identical replicas. Reference photos are emailed separately, labeled by line or unit ID. No payment is collected. Staff-only requests are subject to a separate agreement and quoted fee.
+
+For a new agency gallery entry, set `publicAvailableAfter` to the ISO date (YYYY-MM-DD) on which its public availability begins, calculated as 30 days after completion and delivery. For staff-only exclusivity, set `staffOnly: true`. The gallery remains visible but suppresses its public request and eBay buttons during the restriction. These controls are presentation only: the owner must also withhold external marketplace listings and reject public orders until the courtesy period ends or exclusivity is lifted in writing. Do not add restricted listings to eBay in advance.

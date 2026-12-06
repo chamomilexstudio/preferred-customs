@@ -276,3 +276,6 @@ footer a{color:var(--light);text-decoration:underline}
 .stripe{height:3px;background:var(--red)}.brand-mark{filter:none}.section-rule{height:2px;width:36px}.nav-toggle{min-height:44px;min-width:44px;align-items:center;justify-content:center}
 @media(max-width:780px){.hero-layout{grid-template-columns:1fr;gap:1.5rem}.hero{padding:1.85rem 1.1rem 2rem}.hero-model{max-width:570px}.hero h1{font-size:clamp(1.95rem,6.7vw,2.6rem)}.hero-sub{margin-bottom:1.05rem}.hero-model figcaption{font-size:.78rem}}
 @media(max-width:560px){.hero-btns{gap:.6rem;display:grid;grid-template-columns:1fr}.hero-link{font-size:.84rem}.hero-tag{font-size:.86rem}.hero-model{padding:.35rem}.announcement{font-size:.78rem;padding:.45rem .55rem}}
+
+/* Group requests: follows the existing card and form design. */
+.agency-order{margin-top:1.5rem;scroll-margin-top:6rem}.agency-order>p{margin:.5rem 0 1rem}.agency-vehicle{min-width:0;border:1px solid var(--line2);border-radius:6px;padding:1rem;margin:0 0 .8rem;display:grid;gap:1rem}.agency-vehicle legend{padding:0 .5rem;font-weight:600}.agency-vehicle [data-remove]{justify-self:start}.agency-actions{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}.agency-vehicle .row>*{min-width:0}
