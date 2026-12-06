@@ -58,3 +58,13 @@ Business policy / content:
 
 ## E. Future opportunities (optional, not started)
 Per-model pages for SEO; availability table once data exists; customer-photo upload via a form service; agency testimonials with permission; Etsy listing link; trimming repo images.
+
+## Owner's December 5 follow-up
+- [x] Special / Limited Edition display case included; styles vary.
+- [x] 30-day courtesy period after completion and delivery; public gallery display remains permitted.
+- [x] Staff-only exclusivity option, separate agreement and fee quoted during ordering.
+- [x] Written authorization from Chief or Assistant Chief before alteration or reuse of agency graphics on other projects.
+- [x] Dedicated agency request form with shared contact and multiple vehicle configurations.
+- [x] Original centered emblem and scrolling marquee restored; reduced-motion behavior preserved.
+- [x] Group quantity, multiple configurations, removal, and mocked success/error paths tested; no real customer request sent.
+- [ ] Verify updated public domain, responsive browser behavior, and authorized real submission receipt before release.

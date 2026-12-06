@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=20261205-agency">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -72,9 +72,8 @@
 <main id="main">
 <!-- HERO -->
 <header class="hero" id="top">
-  <div class="hero-layout">
-  <div class="hero-copy">
-  <p class="eyebrow">Made to order · 1/24 scale</p>
+  <img class="hero-logo" src="logo.webp" width="200" height="200" alt="Preferred Customs fire, EMS and police emblem" fetchpriority="high">
+  <p class="eyebrow">Hilliard, Ohio &nbsp;·&nbsp; Made to Order</p>
   <h1>Custom Emergency<br><span>Diecast Vehicle Models</span></h1>
   <p class="hero-tag">Built to serve those who serve</p>
   <p class="hero-sub">Custom <strong>1/24 scale</strong> police, fire and EMS replicas with the logos, emblems, colors and details that make each vehicle unique, built by hand in <strong>Hilliard, Ohio</strong>.</p>
@@ -82,16 +81,17 @@
     <a class="btn btn-red" href="#contact">Request a Custom Build</a>
     <a class="btn btn-outline" href="#gallery">See the Gallery</a>
   </div>
-  <p class="hero-link">Also find us on <a href="https://www.ebay.com/usr/preferredcustomsohio" data-link="ebay" target="_blank" rel="noopener">eBay ↗</a></p>
-  </div>
-  <figure class="hero-model">
-    <a href="#gallery" aria-label="Explore real model photographs"><img src="vehicles/crown-vic-unit-22/01-front-three-quarter-passenger-side.jpg" alt="A white Crown Victoria Unit 22 diecast police vehicle viewed from the front passenger side" width="1600" height="1200" fetchpriority="high"></a>
-    <figcaption>Crown Victoria: Unit 22 · Gallery example, made to order</figcaption>
-  </figure>
-  </div>
+  <p class="hero-link">Every model is made to order. Also find us on <a href="https://www.ebay.com/usr/preferredcustomsohio" data-link="ebay" target="_blank" rel="noopener">eBay ↗</a></p>
 </header>
 
 <div class="stripe"></div>
+<div class="marquee" aria-label="Built to serve those who serve. Handcrafted custom emergency diecast vehicles. Made to order in Ohio.">
+  <div class="marquee-track">
+    <span>Built to serve those who serve &nbsp;•&nbsp; Handcrafted custom emergency diecast vehicles &nbsp;•&nbsp; Made to order in Ohio &nbsp;•&nbsp;</span>
+    <span aria-hidden="true">Built to serve those who serve &nbsp;•&nbsp; Handcrafted custom emergency diecast vehicles &nbsp;•&nbsp; Made to order in Ohio &nbsp;•&nbsp;</span>
+  </div>
+</div>
+
 <div class="facts">
   <div class="facts-inner">
     <div><div class="fact-num">35+</div><div class="fact-label">Years of experience</div></div>
@@ -442,6 +442,6 @@
 </dialog>
 
 <script src="js/config.js"></script>
-<script src="js/main.js"></script>
+<script src="js/main.js?v=20261205-agency-fix"></script>
 </body>
 </html>
