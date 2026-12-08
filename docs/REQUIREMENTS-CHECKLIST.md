@@ -1,6 +1,6 @@
 # Preferred Customs Ohio: requirements checklist
 
-Last updated: 2026-12-02. Source of truth: Eugene Grant's original outline and his 12/1/2026 revision list.
+Last updated: 2026-12-07. Source of truth: Eugene Grant's original outline and his 12/1/2026 revision list.
 Section A-B are things Claude/tech can do. Section C items need **Eugene's approval or information** before they change.
 
 ## A. Implemented (from Eugene's outline and 12/1 list)
@@ -23,17 +23,16 @@ Section A-B are things Claude/tech can do. Section C items need **Eugene's appro
 Fixed in this pass: 320 px overflow caused by grid minimums.
 
 **Not verified:**
-- Live site and domain (sandbox cannot reach it); HTTPS/DNS status
 - Email delivery to eugene@ (needs authorized real test, see C)
 - Screen-reader testing, real-device testing, Lighthouse
 - Social preview rendering
 
-**Open technical issues:**
-- CNAME file was deleted from the repo; re-add apex `preferredcustomsohio.com` in Settings > Pages
-- Old Squarespace Defaults DNS records must be deleted
-- Original full-size photos in the repo root are public but unused (large; consider removing from the repo)
-- Formspree free-tier limits and spam settings need checking in the dashboard
-- Email signature logo only loads once the domain is live
+**Technical status, December 7:**
+- [x] Live at https://preferredcustomsohio.com and www, HTTPS working, served by nginx on Roman's server (not GitHub Pages). Publish with `./deploy.sh`.
+- [x] Full-size camera originals moved out of the repo and off the site (kept privately by Roman).
+- [x] Privacy page corrected: "web server access logs" instead of GitHub Pages. Eugene to approve the wording (see C).
+- [ ] Formspree free-tier limits and spam settings: check in the dashboard.
+- [ ] Email signature logo: check it loads now that the domain is live.
 
 ## C. Needs Eugene (do not change without approval)
 Business policy / content:
@@ -49,12 +48,14 @@ Business policy / content:
 - [ ] "Independent builder, not affiliated with agencies" disclaimer
 - [ ] Privacy page wording and data-retention practice
 - [ ] Phone numbers and Ilya's title for signatures
+- [ ] Confirm the claims "35+ years of experience" and "Our staff consists of FIRE/EMS professionals"
+- [ ] Shipping wording: "Orders ship exclusively with UPS" vs. allowing other carriers at the customer's cost
+- [ ] Comfortable naming real agencies (e.g. Miami-Dade, Toledo) and unit numbers in gallery photo descriptions
+- [ ] Gallery: hide the empty Fire, EMS and Special tabs until they have photos, or keep them with the "being added" note
 - [ ] Authorization for one real test submission (emails Eugene; Formspree needs first-submission confirmation)
 
 ## D. Hosting
-- GitHub Pages terms say it is not intended as free hosting for an online business; an inquiry site with off-site payments is a gray area.
-- Cloudflare Pages free plan: 500 builds/month, 20,000 files, 25 MiB per file; its limits page does not address commercial use, so confirm the terms before relying on it.
-- The site is static, so moving later is easy. Decision belongs to Eugene/Roman.
+Decided: the site is on Roman's own server with chamomile.studio and petersokol.me. Not GitHub Pages.
 
 ## E. Future opportunities (optional, not started)
 Per-model pages for SEO; availability table once data exists; customer-photo upload via a form service; agency testimonials with permission; Etsy listing link; trimming repo images.
@@ -67,4 +68,5 @@ Per-model pages for SEO; availability table once data exists; customer-photo upl
 - [x] Dedicated agency request form with shared contact and multiple vehicle configurations.
 - [x] Original centered emblem and scrolling marquee restored; reduced-motion behavior preserved.
 - [x] Group quantity, multiple configurations, removal, and mocked success/error paths tested; no real customer request sent.
-- [ ] Verify updated public domain, responsive browser behavior, and authorized real submission receipt before release.
+- [x] Public domain live and verified (December 7).
+- [ ] Authorized real submission receipt (see C).
