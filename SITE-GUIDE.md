@@ -37,34 +37,20 @@
 ```
 Photo order is carousel order; the first photo is the card cover. A vehicle with one photo automatically hides the arrows and thumbnails. Add `"thumb": "path/small.jpg"` to any photo to use a small image for the thumbnail strip. Put an eBay listing URL in `"ebay"` to show a "View on eBay" button. `agency` is the line shown under the vehicle's name (leave it `""` to hide it). `category` is one of `law`, `fire`, `ems` or `special` (Special / Limited Editions). Empty categories show a friendly "photos are being added" message. Watch the commas, because one missing comma breaks the whole gallery (jsonlint.com can check it).
 
-**Original photos:** the full-size camera originals in the repo root, `Miami_Dade_Pics/` and `Diamond_Series/` are no longer used by the site. Keep them as backups elsewhere and delete them from the repo when convenient to make it lighter.
+**Original photos:** the full-size camera originals are kept privately on the Mac in `Opera/Archive/preferred-customs-originals`, not in this repo.
 
-## Publishing (GitHub Pages) and the domain
-Verified against GitHub's current docs (docs.github.com, "Managing a custom domain for your GitHub Pages site").
+## Publishing
 
-1. **Repo → Settings → Pages**: Source = *Deploy from a branch*, branch `main`, folder `/ (root)`. Save.
-2. **Add the custom domain first**: in the same Pages screen type `preferredcustomsohio.com` and Save (GitHub recommends doing this before DNS to prevent takeover). Consider also verifying the domain (Settings → Pages → Add a domain under your account) for extra protection.
-3. **DNS** (where you edit it is explained below). Remove any default/placeholder records for `@` and `www` first.
+The site is served by nginx on the same server as chamomile.studio and petersokol.me
+(folder `/var/www/preferredcustomsohio.com`). It is not on GitHub Pages.
 
-| Type | Host / Name | Value |
-|---|---|---|
-| A | `@` | 185.199.108.153 |
-| A | `@` | 185.199.109.153 |
-| A | `@` | 185.199.110.153 |
-| A | `@` | 185.199.111.153 |
-| AAAA (optional) | `@` | 2606:50c0:8000::153 |
-| AAAA (optional) | `@` | 2606:50c0:8001::153 |
-| AAAA (optional) | `@` | 2606:50c0:8002::153 |
-| AAAA (optional) | `@` | 2606:50c0:8003::153 |
-| CNAME | `www` | `<your-github-username-or-org>.github.io` (no repo name) |
+1. Check the page in a browser: open `index.html`.
+2. `git add -A && git commit -m "what changed" && git push`
+3. `./deploy.sh` backs up the live site on the server, then copies the last pushed commit.
+4. If you deleted or renamed a file, remove it on the server too:
+   `ssh opera-vps 'cd /var/www/preferredcustomsohio.com && rm -f OLD-FILE'`
 
-The `<github-username>` is the account that owns the repo (the repo URL you gave me points to `chamomilexstudio`, so the value would be `chamomilexstudio.github.io`. Confirm that's the owner account). Don't use wildcard (`*`) records.
-
-4. **HTTPS**: after DNS propagates (up to 24 hours), tick **Enforce HTTPS** in Settings → Pages. It can take a while to appear.
-5. **Email safety**: do not touch existing `MX`, `TXT` (SPF, DKIM `google._domainkey`, verification), or `CNAME` records used by Google Workspace. You are only adding the `@` A/AAAA records and the `www` CNAME. If an old `A`/`CNAME` for `@` or `www` points to a Google Domains/Squarespace parking site, replace just those.
-
-### Where is the domain managed?
-Google Domains was shut down and its registrations were moved to **Squarespace Domains**. Squarespace states you can keep a domain there without using their website builder, and that it supports all DNS record types. So most likely you log in at domains.squarespace.com with the Google account that owned the domain, and edit DNS there (Domains → your domain → DNS Settings). You do **not** need to buy the domain again. You can confirm the registrar and current nameservers by looking up the domain at lookup.icann.org. Google Workspace email keeps working as long as the MX records stay.
+Email (Google Workspace) depends on the domain's MX and TXT records. Leave those alone when changing DNS.
 
 ## Payments (PayPal)
 - The site never handles card data or PayPal secrets. The PayPal.Me link only appears in the "approved quotes" box.
